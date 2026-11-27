@@ -1,0 +1,193 @@
+<!DOCTYPE html>
+<html lang="he" dir="rtl"><head>
+<meta charset="UTF-8">
+<script>
+// The delivered HTML is readable before any enhancements or web fonts load.
+window.siteStartedAt = Date.now();
+window.recoverSite = function () {
+  document.documentElement.classList.remove('typography-pending', 'js-reveal', 'js');
+  document.documentElement.classList.add('basic-site');
+  if (!document.body) return;
+  document.body.classList.remove('intro-active', 'title-flight-active');
+  var invitation = document.getElementById('invitation');
+  if (invitation) invitation.hidden = true;
+  document.querySelectorAll('[inert]').forEach(function (element) { element.removeAttribute('inert'); });
+  document.querySelectorAll('.invitation-title-flight,.invitation-paper-flight').forEach(function (element) { element.remove(); });
+  document.querySelectorAll('.cursor-glow-active').forEach(function (element) { element.classList.remove('cursor-glow-active'); });
+};
+window.addEventListener('error', function (event) {
+  if ((event.filename && event.filename.indexOf('/app.js') !== -1) ||
+      (event.target && event.target.tagName === 'SCRIPT')) window.recoverSite();
+}, true);
+window.typographyDeadline = setTimeout(function () {
+  document.documentElement.classList.add('typography-fallback');
+  document.dispatchEvent(new Event('typographytimeout'));
+}, 4000);
+</script>
+<script defer src="/app.js?v=fed0ce728f26"></script>
+<link rel="preload" href="/assets/font-3.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="/assets/font-5.ttf" as="font" type="font/ttf" crossorigin><link rel="preload" href="/assets/roboto-mono-variable.ttf" as="font" type="font/ttf" crossorigin><meta name="viewport" content="width=device-width, initial-scale=1"><meta name="theme-color" content="#071426"><title>חנוכה 2026 בהילטון תל אביב</title><meta name="description" content="10 בדצמבר 2026, בשעה 18:00. הערב השביעי בהילטון תל אביב. תוכנית הערב, קוד לבוש ומידע לאורחים."><meta property="og:title" content="חנוכה 2026 בהילטון תל אביב"><meta property="og:description" content="10 בדצמבר 2026, בשעה 18:00. הערב השביעי בהילטון תל אביב. תוכנית הערב, קוד לבוש ומידע לאורחים."><meta property="og:image" content="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/assets/hanukkah-2026-social-rays-v2.jpg"><meta property="og:image:width" content="1200"><meta property="og:image:height" content="630"><meta property="og:image:type" content="image/jpeg"><meta property="og:image:alt" content="Hanukkah 2026 בכיתוב זהב על רקע כחול עמוק עם קרני אור רכות."><meta property="og:locale" content="he_IL"><meta property="og:url" content="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/he/"><meta name="twitter:card" content="summary_large_image"><meta name="twitter:title" content="חנוכה 2026 בהילטון תל אביב"><meta name="twitter:description" content="10 בדצמבר 2026, בשעה 18:00. הערב השביעי בהילטון תל אביב. תוכנית הערב, קוד לבוש ומידע לאורחים."><meta name="twitter:image" content="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/assets/hanukkah-2026-social-rays-x-v2.jpg"><meta name="twitter:image:alt" content="Hanukkah 2026 בכיתוב זהב על רקע כחול עמוק עם קרני אור רכות."><meta property="og:type" content="website"><link rel="icon" href="/assets/favicon.svg?v=092d54b2a035" type="image/svg+xml"><link rel="canonical" href="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/he/"><link rel="alternate" hreflang="ru" href="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/ru/"><link rel="alternate" hreflang="en" href="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/en/"><link rel="alternate" hreflang="he" href="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/he/"><link rel="alternate" hreflang="x-default" href="https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/ru/"><link rel="stylesheet" href="/assets/fonts.css?v=2a3f4c0c1abe"><link rel="stylesheet" href="/style.css?v=ac0f69f76390"><link rel="stylesheet" href="/invitation.css?v=03083af1331f"><link rel="stylesheet" href="/typography.css?v=62a33a0cd3f4"><link id="runtime-styles" rel="stylesheet" href="/runtime.css?v=95ff27a82938"></head>
+<body>
+<a class="skip" href="#main">דילוג&nbsp;לתוכן</a>
+
+<header class="site-header"><a class="brand congress-brand" href="https://fjwc.ru/" target="_blank" rel="noopener" aria-label="קונגרס הנשים היהודיות הראשון"><img draggable="false" decoding="async" class="congress-mark" src="/assets/logo-fjwc.svg" alt="" width="32" height="32" draggable="false"><span class="congress-wordmark"><img draggable="false" decoding="async" class="congress-text-art" src="/assets/logo-fjwc-text-en.svg?v=5d46c4f54134" alt="" width="128" height="32" draggable="false"></span></a>
+<nav class="desktop-nav" aria-label="תפריט"><a href="#evening">המטרה&nbsp;שלנו</a><a href="#programme">התוכנית</a><a href="#story">הסיפור&nbsp;שלנו</a><a href="#participation">לקחת&nbsp;חלק</a></nav>
+<div class="header-actions"><div class="audio-control">
+<button class="audio-toggle" type="button" aria-pressed="false" aria-label="הפעלת מוזיקה" title="הפעלת מוזיקה" data-label-on="הפעלת מוזיקה" data-label-off="כיבוי מוזיקה" data-error="לא ניתן להפעיל את המוזיקה. נסו שוב."><span class="audio-icon-off"><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3ZM16 9l6 6m0-6-6 6"/></svg></span><span class="audio-icon-on" hidden><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M3 9h4l5-4v14l-5-4H3ZM16 8a6 6 0 0 1 0 8M19 5a10 10 0 0 1 0 14"/></svg></span></button>
+
+<span class="audio-status" role="status"></span>
+</div><div class="language-control"><details class="language"><summary aria-label="שפה">HE <span class="chevron" aria-hidden="true"></span></summary>
+<div class="language-menu"><a href="/ru/" lang="ru" hreflang="ru">Русский</a><a href="/en/" lang="en" hreflang="en">English</a><a href="/he/" lang="he" hreflang="he" aria-current="page">עברית</a></div></details><span class="header-blessing" lang="he" dir="rtl">בס״ד</span></div><button class="menu-toggle" aria-label="תפריט" aria-expanded="false" aria-controls="mobile-nav"><span aria-hidden="true"><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M4 6H20M4 12H20M4 18H20"/></svg></span></button></div>
+<nav id="mobile-nav" hidden aria-label="תפריט"><a href="#evening">המטרה&nbsp;שלנו</a><a href="#programme">התוכנית</a><a href="#story">הסיפור&nbsp;שלנו</a><a href="#participation">לקחת&nbsp;חלק</a><a href="#contact">יצירת&nbsp;קשר</a></nav></header>
+
+<section id="invitation" class="invitation" hidden aria-label="הזמנה אישית עבורכם">
+<div class="silk" aria-hidden="true"></div>
+<div class="intro-corners"><span>משיח&nbsp;עכשיו</span></div>
+<div class="intro-heading">
+<h2>ערב&nbsp;מיוחד<br>מתחיל&nbsp;בהזמנה.</h2></div>
+<div class="envelope-wrap"><button class="envelope" id="open-invitation" aria-label="פתיחת ההזמנה"><span class="envelope-back"></span><span class="letter" aria-hidden="true"><span class="letter-mark"><img draggable="false" decoding="async" class="congress-mark" src="/assets/logo-fjwc.svg" alt="" width="32" height="32" draggable="false"></span><span class="letter-title">חנוכה</span><span class="letter-year event-year">2026</span><span class="letter-datetime date-type"><span class="letter-date">10 בדצמבר&nbsp;2026</span><span class="letter-time" dir="ltr">18:00</span></span><span class="place-type">הילטון תל&nbsp;אביב</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal"><img draggable="false" decoding="async" src="/assets/original-seal.png" alt="" width="1254" height="1254"></span><span class="envelope-address">עבורכם. בחום&nbsp;ובאור.</span></button></div>
+<div class="intro-bottom"><button class="intro-skip">פתיחת&nbsp;ההזמנה</button></div>
+<div class="intro-edition"><a class="hotel-mention" href="https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/" target="_blank" rel="noopener">הילטון תל&nbsp;אביב</a> <span class="date-type">10 בדצמבר&nbsp;2026</span></div></section>
+
+<main id="main" tabindex="-1">
+
+<section class="hero" id="top">
+<div class="silk" aria-hidden="true"></div>
+<div class="hero-topline"><span>משיח&nbsp;עכשיו</span></div>
+<div class="hero-content">
+<h1><span class="hero-word">חנוכה</span><span class="hero-year event-year">2026</span></h1>
+<h2>האור שמחבר&nbsp;בינינו.</h2>
+</div>
+<div class="hero-meta section">
+<div class="hero-schedule">
+<div class="hero-date"><strong class="date-type">10 בדצמבר&nbsp;2026 </strong><span class="date-type hero-meta-label">יום&nbsp;חמישי</span></div>
+<div><strong class="hero-time date-type" dir="ltr">18:00 </strong></div>
+</div>
+<address class="hero-location"><p class="place-type"><a class="hotel-mention" href="https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/" target="_blank" rel="noopener">הילטון תל&nbsp;אביב</a></p><p class="address-type"><a class="address-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hilton+Tel+Aviv%2C+205+HaYarkon+Street%2C+Independence+Park%2C+Tel+Aviv%2C+Israel" target="_blank" rel="noopener"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 6.5C13.5 10 8 14.5 8 14.5S2.5 10 2.5 6.5a5.5 5.5 0 1 1 11 0ZM10 6.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>רחוב הירקון 205, גן העצמאות, תל אביב,&nbsp;ישראל</a>&nbsp;<span class="navigation-option"><a class="waze-link" href="https://www.waze.com/live-map/directions/il/tel-aviv-district/tel-aviv-yafo/hilton-tel-aviv?to=place.ChIJTTKZgnZMHRURA7ZhchPQTdU" target="_blank" rel="noopener">Waze</a></span></p></address>
+<a class="scroll-cue" href="#evening"><bdi class="scroll-cue-label">גללו וגלו&nbsp;עוד</bdi><span class="scroll-cue-mouse" aria-hidden="true"></span></a>
+</div></section>
+
+<section id="evening" class="section about">
+<div class="section-heading reveal">
+<p class="eyebrow">מפגש ברוח&nbsp;המסורת</p>
+<h2>ערב&nbsp;אחד.<br><em>השפעה&nbsp;שנשארת.</em></h2></div>
+<div class="about-copy reveal">
+<p class="lead">אנחנו מתכנסים לא רק כדי לחגוג את חנוכה, אלא כדי להפוך הכרת תודה לעשייה, נדיבות להזדמנויות ואור לעתיד בהיר&nbsp;יותר.</p></div></section>
+
+<section id="congress" class="section congress-about" aria-label="קונגרס הנשים היהודיות הראשון">
+<p class="lead"><a class="congress-name-type" href="https://fjwc.ru/" target="_blank" rel="noopener">קונגרס הנשים היהודיות&nbsp;הראשון</a> הוא פלטפורמה בינלאומית המאחדת פילנתרופים, תורמים, יזמים, מנהיגי קהילות, גברים, נשים ומשפחות סביב צדקה, מורשת יהודית, ערכים רוחניים ואחריות&nbsp;חברתית.</p>
+<p class="lead">אנו מאמינים שמנהיגות אמיתית נמדדת לא רק בהישגים אישיים, אלא גם בחיים שאנו משנים, בהזדמנויות שאנו יוצרים ובאור שאנו מביאים לעולם&nbsp;הזה.</p>
+<aside class="congress-support">
+<p class="congress-support-name">בתמיכת קרן הצדקה של יהודי ההרים&nbsp;סטמגי</p>
+<p class="congress-support-anniversary">25 שנים&nbsp;<bdi>2001-2026</bdi></p>
+</aside>
+</section>
+
+<section id="school" class="section school-section" aria-labelledby="school-title">
+<div class="section-heading"><h2 id="school-title">תמיכה בבית&nbsp;הספר</h2></div>
+<div class="school-copy"><h3><a href="https://beit-chaya-mushka-school.jurenites.chatgpt.site/">בית הספר לבנות ״בית חיה&nbsp;מושקא״, כפר&nbsp;חב״ד</a></h3>
+<p class="lead">מטרת הצדקה של הערב היא לתמוך בבית הספר&nbsp;ובתלמידותיו. סרט שיוקרן במסגרת התוכנית יציג את בית הספר ואת&nbsp;עשייתו.</p>
+<div class="school-actions"><a href="https://beit-chaya-mushka-school.jurenites.chatgpt.site/">להכיר את בית&nbsp;הספר</a><a href="#participation">לשוחח על תמיכה בבית&nbsp;הספר</a></div>
+</div></section>
+
+<section id="president-message" class="section president-message" aria-labelledby="president-title">
+<div class="section-heading"><h2 id="president-title">מסר אישי&nbsp;מהנשיאה</h2></div>
+<figure class="president-letter">
+<blockquote><p class="lead">אני מאמינה שכל אדם שהתברך בהזדמנויות יכול ליצור הזדמנויות עבור&nbsp;אחרים.</p><p class="lead">חנוכה מזכיר לנו שאור אינו דבר שאנו שומרים&nbsp;לעצמנו. הוא דבר שהופקד בידינו כדי שנחלוק אותו עם&nbsp;אחרים.</p><p class="lead">אני מזמינה אתכם להצטרף אלינו בתל אביב לערב שבו נדיבות הופכת למורשת, ושבו יחד נוכל לשנות את עתידו של הדור&nbsp;הבא.</p></blockquote>
+<figcaption class="president-signature"><span class="president-name" dir="ltr">Judith&nbsp;Sorkina</span><span class="president-role">מייסדת&nbsp;ונשיאה</span></figcaption>
+</figure></section>
+
+<section id="programme" class="section programme" aria-label="תוכנית הערב">
+<h2>תוכנית&nbsp;הערב</h2>
+<p class="program-timing-note">לוח זמנים&nbsp;ראשוני</p>
+<ol class="program-list"><li id="program-welcome" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M7.5 22.5v-19h17v19M3.5 22.5h25"/><path d="m7.5 3.5-4 3v19l4-3Zm17 0 4 3v19l-4-3Z"/><path d="M5.5 14.5v3m21-3v3M11.5 22.5h9l4 7h-17Z"/></g></svg></span><div class="program-chapter-visual"><h3><time class="program-time date-type" dir="ltr" datetime="2026-12-10T18:00:00+02:00">18:00</time> קבלת פנים&nbsp;חגיגית</h3><figure class="program-single-photo program-welcome-photo"><img draggable="false" decoding="async" src="/assets/welcome-reception-7353.jpg" alt="קבלת אורחים ושיחות על השטיח האדום באירוע קודם" width="1320" height="1952" loading="lazy" decoding="async" draggable="false"></figure></div><p>קבלת האורחים באווירה של ערב גאלה&nbsp;בינלאומי. צילומים, שיחות נעימות והיכרויות&nbsp;חדשות.</p></div></li><li id="program-seating" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M9 5h14v12H9zM7 17h18v5H7zM9 22v6m14-6v6M9 9h14"/></svg>
+</span><h3><time class="program-time date-type" dir="ltr" datetime="2026-12-10T18:45:00+02:00">18:45</time> התכנסות במקומות&nbsp;הישיבה</h3><p>האורחים מוזמנים לתפוס את מקומותיהם לקראת תחילת התוכנית&nbsp;החגיגית.</p></div></li><li id="program-candles" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M16 7.5v20M4 12.5v1l12 12 12-12v-1M7 12.5v1l9 9 9-9v-1M10 12.5v1l6 6 6-6v-1M13 12.5v1l3 3 3-3v-1M12 27.5h8M10 29.5h12"/><path d="M3 10.5h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5Zm6 0h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5Zm3 0h2l-.25 2h-1.5ZM15 5.5h2l-.25 2h-1.5Z"/><path d="M4 7.5v1m3-1v1m3-1v1m3-1v1m3-6v1m3 4v1m3-1v1m3-1v1m3-1v1"/></g></svg></span><div class="program-chapter-visual"><h3><time class="program-time date-type" dir="ltr" datetime="2026-12-10T19:00:00+02:00">19:00</time> הדלקת נרות&nbsp;חנוכה</h3><figure class="program-single-photo program-ceremony-photo"><img draggable="false" decoding="async" src="/assets/candle-lighting-7365.jpg" alt="הדלקת נרות חנוכה במפגש קודם" width="1280" height="854" loading="lazy" decoding="async" draggable="false"></figure></div><p>הלב הרוחני של הערב: הדלקה חגיגית של נרות חנוכה, המסמלת אור, אמונה, אחדות והמשכיות בין&nbsp;הדורות.</p></div></li><li id="program-choir" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="7" r="3"/><circle cx="7" cy="12" r="2.5"/><circle cx="25" cy="12" r="2.5"/><path d="M11 20v-5a5 5 0 0 1 10 0v5M3 26v-7a4 4 0 0 1 8 0v7m10 0v-7a4 4 0 0 1 8 0v7M11 22l5 2 5-2v7l-5 2-5-2zM16 24v7"/></svg>
+</span><h3>קולות הדור&nbsp;הבא</h3><p>הופעה של מקהלת&nbsp;בנים.</p></div></li><li id="program-dinner" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><circle cx="16" cy="16" r="8.5"/><circle cx="16" cy="16" r="5.5"/><path d="M3.5 3.5v25M1.5 3.5v7a2 2 0 0 0 4 0v-7M28.5 28.5v-25c-2 2-3 5-3 10h3"/></g></svg></span><h3>ארוחת גאלה כשרה&nbsp;ויוקרתית</h3><p>ארוחת ערב כשרה וחגיגית ושיחות עם נציגי הקהילה הבינלאומית, יזמים, פילנתרופים ואישי&nbsp;ציבור.</p></div><!-- Dinner photos temporarily hidden.
+<div id="atmosphere" class="program-media" role="group" aria-label="אווירת המפגש"><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/atmosphere-7357.jpg" alt="שולחן חגיגי ותאורה בחלל" width="1031" height="1525" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/atmosphere-7367-hanukkah-rays-v2.jpg" alt="חלל האירוע עם הזמנה לחנוכה 2026 על המסך" width="1536" height="1024" loading="lazy"></div></figure></div>
+--></li><li id="program-legacy" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="5" width="26" height="19" rx="1"/><path d="M16 24v5m-6 0h12M13 10l8 5-8 5z"/></svg>
+</span><h3>נתינה&nbsp;ומורשת</h3><p>סרט על בית הספר <a class="school-mention" href="https://beit-chaya-mushka-school.jurenites.chatgpt.site/">״חיה&nbsp;מושקא״</a> והצגת יוזמת צדקה לתמיכה&nbsp;בו.</p></div></li><li id="program-giving" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><g transform="rotate(-40 12.5 9.5)"><path d="M7 5.5c-3.5 0-3.5 8 0 8 2 0 2-1.5 5.5-1.5s3.5 1.5 5.5 1.5c3.5 0 3.5-8 0-8-2 0-2 1.5-5.5 1.5S9 5.5 7 5.5Z"/><path d="M7 5.5c-1.5 2-1.5 6 0 8m11-8c1.5 2 1.5 6 0 8M11 12.2V24a1.5 1.5 0 0 0 3 0V12.2"/></g><ellipse cx="11" cy="26" rx="7" ry="1.25"/><path d="M4 26v2c0 1.7 14 1.7 14 0v-2"/></g></svg></span><div class="program-chapter-visual"><h3>מכירה פומבית לצדקה של דולרים&nbsp;מהרבי</h3></div><div class="program-auction-summary"><p>מכירה פומבית לצדקה לתמיכה בבית&nbsp;הספר.</p><p><a href="#legacy-auction">על המסורת והפריטים&nbsp;במכירה</a></p></div></div></li><li id="program-music" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><rect x="12" y="3" width="8" height="14" rx="4"/><path d="M9 12v2a7 7 0 0 0 14 0v-2M16 21v7.5m-7 0h14M12 10.5h8"/></g></svg></span><h3>מוזיקה חיה ואורחים&nbsp;נכבדים</h3><p>הופעות מוזיקליות, אווירה חגיגית ודברי ברכה מפי אורחים&nbsp;נכבדים.</p></div><section id="guests" class="program-guests" aria-label="אורחים ממפגשים קודמים"><p class="eyebrow">במפגשים&nbsp;קודמים</p><p>הופעות ומפגשים שנשארו&nbsp;בזיכרון.</p><div class="gallery guests-gallery" tabindex="0" role="region" aria-label="אורחים ממפגשים קודמים"><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7347-original.jpg" alt="אורח בכובע שחור נושא דברים ליד מיקרופון במפגש קודם" width="1320" height="862" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7348-original.jpg" alt="אורח עם פרס ליד מיקרופון ומשתתפת המחזיקה תעודה במפגש קודם" width="1320" height="847" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7360-original.jpg" alt="זמרת עם מיקרופון על הבמה" width="1320" height="848" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7363-original.jpg" alt="אורח מופיע בז׳קט מעוטר" width="1320" height="838" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7364-original.jpg" alt="אורח מחזיק פרס ליד מיקרופון" width="1320" height="822" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7351-original.jpg" alt="אורח עם משקפיים במהלך הופעה" width="1320" height="840" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7352-original.jpg" alt="אורחת בכומתה שחורה עם מיקרופון" width="1320" height="1907" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/guest-7349-original.jpg" alt="אורחת נושאת דברים במפגש" width="1320" height="1952" loading="lazy"></div></figure></div></section></li><li id="program-celebration" class="program-chapter"><div class="program-chapter-heading"><span class="program-marker" aria-hidden="true"><svg class="program-icon" aria-hidden="true" focusable="false" xmlns="http://www.w3.org/2000/svg" width="32" height="32" viewBox="0 0 32 32" fill="none"><g fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 14.5v14h21v-14M3.5 10.5h25v4h-25ZM14 10.5v18m4-18v18"/><path d="M16 10.5c-5 0-9-1.5-9-4a3 3 0 0 1 3-3c3 0 5 4 6 7Zm0 0c5 0 9-1.5 9-4a3 3 0 0 0-3-3c-3 0-5 4-6 7Z"/></g></svg></span><h3>הגרלת פרסים&nbsp;מיוחדים</h3><p>הגרלת מתנות חגיגית וסיום התוכנית&nbsp;הרשמית.</p></div><!-- Celebration photos temporarily hidden.
+<div class="program-media" role="group" aria-label="אווירת המפגש"><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/atmosphere-7359.jpg" alt="פרחים וציוד להכנת חלות" width="1031" height="1526" loading="lazy"></div></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/atmosphere-7366.jpg" alt="אולם עם שולחנות ערוכים" width="1536" height="1024" loading="lazy"></div></figure></div>
+--></li></ol></section>
+
+<section id="legacy-auction" class="section auction-section" aria-labelledby="auction-title">
+<div class="section-heading"><h2 id="auction-title">מורשת הרבי ומכירה פומבית&nbsp;לצדקה</h2></div>
+<div class="auction-content"><figure class="program-single-photo program-rebbe-photo"><img draggable="false" decoding="async" src="/assets/lubavitcher-rebbe-portrait.jpg" alt="דיוקן הרבי מליובאוויטש, רבי מנחם מנדל שניאורסון" width="990" height="1400" loading="lazy" decoding="async" draggable="false"><figcaption>הרבי&nbsp;מליובאוויטש<br><a href="https://commons.wikimedia.org/wiki/File:Menachem_Mendel_Schneerson.jpg" target="_blank" rel="noopener">Wikimedia Commons, <bdi>יחי המלך המשיח770</bdi>,&nbsp;Artem.G</a><br><a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA&nbsp;4.0</a></figcaption></figure><div class="program-giving-copy"><p>מכירה פומבית המוקדשת למורשתו של הרבי&nbsp;מליובאוויטש ולמסורת הצדקה, העזרה למי שזקוקים&nbsp;לה. מטרת הנתינה היא תמיכה בבית הספר <a class="school-mention" href="https://beit-chaya-mushka-school.jurenites.chatgpt.site/">״חיה&nbsp;מושקא״</a>.</p><p>הרבי העניק למבקרים דולר ועודד אותם לתרום אותו&nbsp;לצדקה. רבים שמרו את השטר שקיבלו כמזכרת מהמפגש ותרמו דולר אחר במקומו, וכך המשיכו שרשרת של מעשים&nbsp;טובים.</p></div></div>
+</section>
+
+<section id="impact" class="section impact-section" aria-labelledby="impact-title">
+<div class="section-heading"><h2 id="impact-title">ההשפעה שלנו&nbsp;במספרים</h2></div>
+<dl class="impact-metrics"><div class="impact-metric"><dt>משפחות המקבלות תמיכה מדי&nbsp;שבוע</dt><dd dir="ltr">320</dd></div><div class="impact-metric"><dt>ילדים עם אוטיזם המקבלים&nbsp;תמיכה</dt><dd dir="ltr">14</dd></div><div class="impact-metric"><dt>תלמידות ביוזמה החינוכית&nbsp;שלנו</dt><dd dir="ltr">150</dd></div><div class="impact-metric"><dt>אורחים באירועים הגדולים ביותר&nbsp;שלנו</dt><dd dir="ltr">3&nbsp;500</dd></div><div class="impact-metric"><dt>פטרונים&nbsp;ופילנתרופים</dt><dd dir="ltr">80</dd></div><div class="impact-metric"><dt>אנשי קשר ייחודיים, לפי&nbsp;הערכה</dt><dd dir="ltr">14&nbsp;000</dd></div></dl>
+</section>
+
+<section id="story" class="section story">
+<div class="section-heading reveal">
+<p class="eyebrow">הסיפור&nbsp;שלנו</p>
+<h2>הערים&nbsp;משתנות.<br><em>האור&nbsp;נשאר.</em></h2>
+<p>מבט למפגשים הקודמים שלנו: מסורות משותפות, רגעים בלתי נשכחים והאנשים שהופכים אותם&nbsp;למיוחדים.</p></div>
+<div class="gallery reveal" tabindex="0" role="region" aria-label="מארכיון המפגשים שלנו"><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/dubai.jpg" alt="הדלקת נרות חנוכה במפגש בדובאי בשנת 2022" loading="lazy" width="1280" height="853"></div><figcaption><h3 class="place-type">דובאי</h3><span>חנוכה,&nbsp;<time class="date-type" datetime="2022">2022</time></span><div class="memory-details"><p class="memory-venue place-type">Four Seasons,&nbsp;דובאי</p></div><div class="memory-actions"><a class="memory-report memory-report-link" href="https://dubaipeople.ae/2023/01/25/yoka-iizuka-jewelry-house-and-the-first-jewish-womens-congress-organize-the-first-ever-hanukkah-miracle-gala-evening-in-dubai/" target="_blank" rel="noopener">על&nbsp;האירוע</a><a class="memory-report memory-video-link" href="https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D0%94%D1%83%D0%B1%D0%B0%D0%B5" target="_blank" rel="noopener" aria-label="וידאו: הפרשת חלה בדובאי"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5 12.5 8 5.5 12.5Z"/></svg>וידאו</a></div></figcaption></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/baku.jpg" alt="נשים במפגש הפרשת חלה בבאקו בשנת 2022" loading="lazy" width="2351" height="1318"></div><figcaption><h3 class="place-type">באקו</h3><span>הפרשת חלה,&nbsp;<time class="date-type" datetime="2022">2022</time></span><div class="memory-details"></div><div class="memory-actions"><a class="memory-report memory-video-link" href="https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D0%91%D0%B0%D0%BA%D1%83" target="_blank" rel="noopener" aria-label="וידאו: הפרשת חלה בבאקו"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5 12.5 8 5.5 12.5Z"/></svg>וידאו</a></div></figcaption></figure><figure class="memory"><div class="photo-frame"><img draggable="false" decoding="async" src="/assets/moscow.jpg" alt="מפגש הפרשת חלה חזית הנשים במוסקבה בשנת 2023" loading="lazy" width="1280" height="853"></div><figcaption><h3 class="place-type">מוסקבה</h3><span>הפרשת חלה ״חזית הנשים״,&nbsp;<time class="date-type" datetime="2023">2023</time></span><div class="memory-details"><p class="memory-venue place-type"><a href="https://vinerpalace.ru/place/" target="_blank" rel="noopener">היכל ההתעמלות אירינה&nbsp;וינר</a></p><address class="memory-address address-type"><a class="address-link" href="https://www.google.com/maps/search/?api=1&amp;query=Irina+Viner+Gymnastics+Palace+24+Luzhniki+Moscow" target="_blank" rel="noopener"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 6.5C13.5 10 8 14.5 8 14.5S2.5 10 2.5 6.5a5.5 5.5 0 1 1 11 0ZM10 6.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>&nbsp;רחוב לוז׳ניקי 24, בניין 24,&nbsp;מוסקבה</a></address></div><div class="memory-actions"><a class="memory-report memory-report-link" href="https://stmegi.com/article/pervyy-zhenskiy-evreyskiy-kongress-i-fond-stmegi-proveli-v-chest-26-iyara-meropriyatie-zhenskiy-fron" target="_blank" rel="noopener">על&nbsp;האירוע</a><a class="memory-report memory-video-link" href="https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D1%87%D0%B5%D1%81%D1%82%D1%8C%2026%20%D0%B8%D1%8F%D1%80%D0%B0%205782%2F2022%20%D0%B3%D0%BE%D0%B4%D0%B0" target="_blank" rel="noopener" aria-label="וידאו: הפרשת חלה לכבוד כ״ו באייר, 2022"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M5.5 3.5 12.5 8 5.5 12.5Z"/></svg>וידאו</a></div></figcaption></figure></div></section>
+
+
+
+
+<section id="patrons" class="section patrons-section" aria-labelledby="patrons-title">
+<div class="section-heading"><h2 id="patrons-title">תומכים&nbsp;ושותפים</h2></div>
+<div class="partners"><img draggable="false" decoding="async" class="vera-group" src="/assets/vera-group.png" alt="VERA Group" width="1080" height="1080" loading="lazy"><a class="partner-link" href="https://stmegi.com/" target="_blank" rel="noopener"><img draggable="false" decoding="async" class="stmegi" src="/assets/stmegi.png" alt="STMEGI, 25 שנה" width="1122" height="1402" loading="lazy"></a></div>
+<p><a href="#participation">לשוחח על&nbsp;שותפות</a></p>
+</section>
+
+<section id="dress-code" class="dress-section">
+<div class="section dress-inner">
+<figure class="dress-visual reveal"><img draggable="false" decoding="async" class="dress-photo" src="/assets/black-tie-editorial.jpg" width="1122" height="1402" loading="lazy" alt="גבר בטוקסידו ואישה בשמלת ערב: השראה ללבוש Black Tie"></figure>
+<div class="dress-copy reveal">
+<h2 lang="en">Black&nbsp;<em>Tie.</em></h2>
+<div class="dress-details">
+<div class="dress-men">
+<h3>לגברים</h3>
+<ul><li>טוקסידו או חליפה כהה&nbsp;ורשמית.</li></ul></div>
+<div class="dress-women">
+<h3>לנשים</h3>
+<ul><li>לבוש ערב אלגנטי&nbsp;וצנוע.</li></ul></div></div></div></div></section>
+
+<section id="venue" class="venue-section">
+<div class="venue-photo"><img draggable="false" decoding="async" src="/assets/hilton-blue-hour.jpg" alt="הילטון תל אביב" loading="lazy" width="1448" height="1086">
+<div class="section venue-photo-caption">
+<h2 class="venue-photo-name place-type"><a class="hotel-mention" href="https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/" target="_blank" rel="noopener">הילטון תל&nbsp;אביב</a></h2>
+<address class="venue-photo-address address-type"><a class="address-link" href="https://www.google.com/maps/dir/?api=1&amp;destination=Hilton+Tel+Aviv%2C+205+HaYarkon+Street%2C+Independence+Park%2C+Tel+Aviv%2C+Israel" target="_blank" rel="noopener"><svg class="line-icon" width="16" height="16" viewBox="0 0 16 16" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M13.5 6.5C13.5 10 8 14.5 8 14.5S2.5 10 2.5 6.5a5.5 5.5 0 1 1 11 0ZM10 6.5a2 2 0 1 1-4 0 2 2 0 0 1 4 0Z"/></svg>רחוב הירקון 205, גן העצמאות, תל אביב,&nbsp;ישראל</a>&nbsp;<span class="navigation-option"><a class="waze-link" href="https://www.waze.com/live-map/directions/il/tel-aviv-district/tel-aviv-yafo/hilton-tel-aviv?to=place.ChIJTTKZgnZMHRURA7ZhchPQTdU" target="_blank" rel="noopener">Waze</a></span></address>
+</div></div>
+<div class="section venue-details">
+<div class="arrival-item reveal">
+<h3>לקראת&nbsp;ההגעה</h3>
+<p class="arrival-schedule date-type"><time class="date-type" datetime="2026-12-10T18:00:00+02:00">יום חמישי, 10 בדצמבר 2026,&nbsp;<bdi>18:00</bdi></time></p>
+<p>יש לברר עם המארגנות את שם האולם ונקודת המפגש לפני&nbsp;ההגעה. למגיעים ברכב, מומלץ לברר מראש את הסדרי החניה עם&nbsp;המלון.</p>
+<p><a href="#contact">צרו קשר עם&nbsp;המארגנות</a> בנוגע להשתתפות, בקשות מיוחדות או צורכי&nbsp;נגישות.</p>
+</div>
+<div class="venue-leisure reveal">
+<h3>לפני תחילת&nbsp;הערב</h3>
+<p>אפשר לטייל בטיילת ובגן העצמאות הסמוכים למלון, או להיפגש לקפה&nbsp;בלובי. יש לברר עם המלון את תנאי הביקור&nbsp;בלובי.</p>
+</div>
+</div></section>
+
+<section class="section faq">
+<h2 class="reveal">לפני&nbsp;שניפגש</h2>
+<div class="faq-list"><details><summary>האם צריך לאשר&nbsp;השתתפות?<span aria-hidden="true"><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4V20M4 12H20"/></svg></span></summary><p>אנא צרו קשר עם המארגנות כדי לברר את פרטי ההשתתפות ולאשר את&nbsp;הגעתכם.</p></details><details><summary>באיזה אולם יתקיים&nbsp;האירוע?<span aria-hidden="true"><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4V20M4 12H20"/></svg></span></summary><p>האירוע יתקיים ב<a class="hotel-mention" href="https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/" target="_blank" rel="noopener">הילטון תל&nbsp;אביב</a>. יש לברר עם המארגנות את שם האולם ונקודת המפגש&nbsp;המדויקת.</p></details><details><summary>אפשר לשאול על תזונה&nbsp;ונגישות?<span aria-hidden="true"><svg class="line-icon" width="24" height="24" viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="1" stroke-linecap="round" stroke-linejoin="round"><path d="M12 4V20M4 12H20"/></svg></span></summary><p>כן. אנא עדכנו את המארגנות מראש בנוגע לצרכים תזונתיים או לסיוע נדרש, כדי לדון באפשרויות&nbsp;הקיימות.</p></details></div></section>
+
+<section id="participation" class="section participation" aria-labelledby="participation-title">
+<div class="section-heading"><h2 id="participation-title">דרכים לקחת&nbsp;חלק</h2>
+<p class="participation-inspiration">היו חלק ממשהו גדול&nbsp;יותר</p>
+<p class="lead">לפרטים על השתתפות, הזמנת שולחן או תמיכה, פנו למארגנים&nbsp;בטלפון.</p></div>
+<ul class="participation-options"><li><div><h3>להשתתף בערב&nbsp;הגאלה</h3><p>הרשמה וכרטיס לערב&nbsp;הגאלה.</p></div><a class="participation-link" href="#contact">לברר על&nbsp;השתתפות</a></li><li><div><h3>להזמין שולחן&nbsp;פרטי</h3><p>הזמנת שולחן לאורחים&nbsp;שלכם.</p></div><a class="participation-link" href="#contact">לברר על הזמנת&nbsp;שולחן</a></li><li><div><h3>להפוך&nbsp;לתומכים</h3><p>תמיכה פילנתרופית&nbsp;אישית.</p></div><a class="participation-link" href="#contact">לשוחח על&nbsp;תמיכה</a></li><li><div><h3>להפוך לשותפים&nbsp;רשמיים</h3><p>אפשרויות לשותפות&nbsp;מסחרית.</p></div><a class="participation-link" href="#contact">לשוחח על&nbsp;שותפות</a></li><li><div><h3>לתמוך בבית&nbsp;הספר</h3><p>תרומה נפרדת לתמיכה בבית&nbsp;הספר.</p></div><a class="participation-link" href="#contact">לשוחח על&nbsp;תרומה</a></li></ul>
+</section>
+
+<section id="contact" class="contact">
+<div class="silk" aria-hidden="true"></div>
+<div class="contact-content reveal">
+<p class="eyebrow">נתראה בתל&nbsp;אביב</p>
+<h2>שיהיה&nbsp;כאן<br><em>עוד&nbsp;אור.</em></h2>
+<p>לאישור ההשתתפות ולשאלות על הערב, צרו קשר עם&nbsp;המארגנות.</p>
+<div class="contact-phones"><a href="tel:+972507707812"><span>ישראל</span><strong class="phone-type" dir="ltr">+972<span class="number-space">&nbsp;</span>50-770-7812</strong></a><a href="tel:+79060990099"><span>בינלאומי</span><strong class="phone-type" dir="ltr">+7<span class="number-space">&nbsp;</span>(906)<span class="number-space">&nbsp;</span>099-00-99</strong></a></div>
+</div></section>
+
+<footer>
+<div><strong class="event-name">חנוכה 2026 ב<a class="hotel-mention" href="https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/" target="_blank" rel="noopener">הילטון תל&nbsp;אביב</a></strong>
+<p>ערב של מסורת, אור&nbsp;ויחד.</p></div><span lang="he" dir="rtl">בס״ד</span></footer>
+</main>
+</body></html>

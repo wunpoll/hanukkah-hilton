@@ -1,0 +1,743 @@
+{
+  "ru": {
+    "title": "Ханука 2026 в Хилтон Тель-Авив",
+    "description": "10 декабря 2026, 18:00. Седьмой вечер в Хилтон Тель-Авив. Программа, дресс-код Black Tie и информация для гостей.",
+    "nav": [
+      "Миссия",
+      "Программа",
+      "Наша история",
+      "Участие"
+    ],
+    "language": "Язык",
+    "menu": "Меню",
+    "skip": "К содержанию",
+    "blessing": "Мошиах сейчас",
+    "invitation": "Ваше приглашение",
+    "introTitle": "Вечер начинается<br>с приглашения.",
+    "introSub": "Свет. Традиции. Встречи, которые остаются с нами.",
+    "open": "Открыть приглашение",
+    "skipIntro": "Перейти к вечеру",
+    "sealed": "Для вас. С теплом и светом.",
+    "host": "Первый Женский Еврейский Конгресс",
+    "presents": "приглашает",
+    "heroLine": "Свет, который нас объединяет.",
+    "heroSub": "Седьмой вечер на берегу Средиземного моря. Встреча, посвящённая традициям, единству и новым знакомствам.",
+    "scroll": "Листайте, чтобы узнать больше",
+    "aboutLabel": "ВСТРЕЧА В СВЕТЕ ТРАДИЦИЙ",
+    "aboutTitle": "Один вечер.<br><em>Добро, которое остаётся.</em>",
+    "aboutText": "Мы собираемся не просто для того, чтобы отпраздновать Хануку, а чтобы превратить благодарность в действие, щедрость в возможности, а свет в лучшее будущее.",
+    "aboutQuote": "«Мы увидели, как свет<br>побеждает тьму».",
+    "programLabel": "ПРОГРАММА ВЕЧЕРА",
+    "programTitle": "От первой свечи<br><em>до последнего аккорда.</em>",
+    "programIntro": "Торжественные мгновения, музыка и радость быть вместе.",
+    "program": [
+      [
+        "Торжественный приём",
+        "Встреча гостей в атмосфере международного светского вечера. Фотографии, приятное общение и новые знакомства."
+      ],
+      [
+        "Рассадка гостей",
+        "Приглашаем гостей занять места перед началом торжественной программы."
+      ],
+      [
+        "Зажигание ханукальных свечей",
+        "Духовное сердце вечера: торжественное зажигание ханукальных свечей, символизирующее свет, веру, единство и преемственность поколений."
+      ],
+      [
+        "Голоса нового поколения",
+        "Выступление хора мальчиков."
+      ],
+      [
+        "Изысканный кошерный гала-ужин",
+        "Праздничный кошерный ужин и общение с представителями международного сообщества, предпринимателями, меценатами и общественными деятелями."
+      ],
+      [
+        "Благотворительность и наследие",
+        "Фильм о школе «Хая Мушка» и представление благотворительной инициативы в её поддержку."
+      ],
+      [
+        "Благотворительный аукцион долларов Рэбе",
+        "Аукцион, посвящённый наследию Любавичского Рэбе и традиции цдаки, помощи тем, кто в ней нуждается. Его благотворительная цель: поддержка школы «Хая Мушка»."
+      ],
+      [
+        "Живая музыка и почётные гости",
+        "Музыкальные выступления, праздничная атмосфера и приветственные обращения почётных гостей."
+      ],
+      [
+        "Розыгрыш особых подарков",
+        "Праздничный розыгрыш подарков и завершение официальной программы."
+      ]
+    ],
+    "dressWomen": "Для женщин",
+    "dressMen": "Для мужчин",
+    "historyLabel": "НАША ИСТОРИЯ",
+    "historyTitle": "Города меняются.<br><em>Свет остаётся.</em>",
+    "historyIntro": "Фотографии прошлых встреч: общие традиции, праздничные мгновения и люди, которые делают их особенными.",
+    "archive": "Из архива встреч",
+    "cities": [
+      "Дубай",
+      "Баку",
+      "Москва"
+    ],
+    "photoAlts": [
+      "Зажигание ханукальных свечей на встрече в Дубае в 2022 году",
+      "Участницы встречи Афрашат Хала в Баку в 2022 году",
+      "Встреча Афрашат Хала «Женский Фронт» в Москве в 2023 году"
+    ],
+    "address": "205 HaYarkon Street, парк Независимости, Тель-Авив, Израиль",
+    "photoCredit": "Фото отеля",
+    "faqTitle": "Перед встречей",
+    "faqs": [
+      [
+        "Нужно ли подтвердить участие?",
+        "Пожалуйста, свяжитесь с организаторами, чтобы уточнить условия участия и подтвердить своё присутствие."
+      ],
+      [
+        "Где находится зал?",
+        "Мероприятие пройдёт в Хилтон Тель-Авив. Название зала и точное место встречи необходимо уточнить у организаторов."
+      ],
+      [
+        "Можно ли задать вопрос о меню или доступности?",
+        "Да. Пожалуйста, заранее сообщите организаторам о пищевых ограничениях и необходимой помощи, чтобы обсудить возможные решения."
+      ]
+    ],
+    "contactLabel": "ДО ВСТРЕЧИ В ТЕЛЬ-АВИВЕ",
+    "contactTitle": "Пусть света<br><em>станет больше.</em>",
+    "contactText": "Свяжитесь с организаторами, чтобы подтвердить участие или уточнить детали вечера.",
+    "israel": "Израиль",
+    "international": "Международный",
+    "organizers": "Организаторы и партнёры",
+    "footer": "Ханука 2026 в Хилтон Тель-Авив",
+    "thanks": "Вечер традиций, света и единства.",
+    "dressPhotoAlt": "Мужчина в смокинге и женщина в вечернем платье: пример Black Tie",
+    "dressWomenItems": [
+      "Элегантный, скромный вечерний наряд."
+    ],
+    "dressMenItems": [
+      "Смокинг или строгий тёмный костюм."
+    ],
+    "arrivalRoomNote": "Название зала и точку встречи уточняйте у организаторов перед приездом.",
+    "drivingNote": "Если вы приезжаете на автомобиле, заранее уточните условия парковки у отеля.",
+    "photoEvents": [
+      "Ханука",
+      "Афрашат Хала",
+      "Афрашат Хала «Женский Фронт»"
+    ],
+    "contactNav": "Контакты",
+    "stmegiAlt": "СТМЭГИ, 25 лет",
+    "eventReport": "Об этом событии",
+    "guestsTitle": "Гости прошлых встреч",
+    "guestsLabel": "На прошлых встречах",
+    "guestsIntro": "Выступления и встречи, которые остались в нашей памяти.",
+    "atmosphereTitle": "Атмосфера встречи",
+    "atmosphereLabel": "Детали прошлых вечеров",
+    "atmosphereAlts": [
+      "Праздничная сервировка и огни в интерьере",
+      "Цветы и принадлежности для приготовления халы",
+      "Зал с накрытыми столами",
+      "Интерьер с экраном приглашения на Хануку 2026"
+    ],
+    "guestAlts": [
+      "Гость в чёрной шляпе выступает у микрофона на прошлой встрече",
+      "Гость с наградой у микрофона и участница с дипломом на прошлой встрече",
+      "Певица с микрофоном на сцене",
+      "Выступление гостя в узорчатом пиджаке",
+      "Гость с наградой у микрофона",
+      "Выступление гостя в очках",
+      "Гостья в чёрном берете с микрофоном",
+      "Гостья с микрофоном на встрече"
+    ],
+    "venueName": "Хилтон Тель-Авив",
+    "eventName": "Ханука",
+    "eventWord": "ХАНУКА",
+    "brandCity": "Тель-Авив",
+    "videoLink": "Видео",
+    "relatedVideo": "Другая встреча",
+    "congressDescriptor": "Первый Женский Еврейский",
+    "congressName": "Конгресс",
+    "venueArrivalTitle": "Перед приездом",
+    "venueLeisureTitle": "До начала вечера",
+    "venueLeisureText": "Рядом с отелем можно прогуляться по набережной и парку Независимости или встретиться за кофе в лобби. Условия посещения лобби уточняйте у отеля.",
+    "venueContactLabel": "Свяжитесь с организаторами",
+    "venueContactNote": "по вопросам участия, особых пожеланий и доступности.",
+    "audioOn": "Включить музыку",
+    "audioOff": "Выключить музыку",
+    "audioVolume": "Громкость",
+    "audioError": "Не удалось включить музыку. Попробуйте ещё раз.",
+    "socialImageAlt": "Hanukkah 2026: золотая надпись на тёмно-синем фоне с мягкими лучами света.",
+    "programLinks": [
+      "Встреча",
+      "Свечи",
+      "Ужин и гости",
+      "Благотворительность",
+      "Музыка",
+      "Розыгрыш"
+    ],
+    "programOrderNote": "Порядок программы может измениться.",
+    "candlePhotoAlt": "Зажигание ханукальных свечей на прошлой встрече",
+    "welcomePhotoAlt": "Встреча гостей и общение на красной дорожке прошлого мероприятия",
+    "auctionPhotoAlt": "Портрет Любавичского Рэбе, рабби Менахема Мендела Шнеерсона",
+    "programTimingNote": "Предварительное расписание",
+    "auctionTradition": "Рэбе передавал посетителям доллар с призывом направить его на благотворительность. Многие сохраняли полученную купюру как память о встрече, а на цдаку отдавали другой доллар, продолжая цепочку добрых дел.",
+    "auctionProvenance": "По предварительным сведениям организаторов, годы получения долларов: 1984 и 1986. Истории получения и состав лотов уточняются.",
+    "auctionSourceLabel": "О традиции долларов Рэбе",
+    "rebbeCaption": "Любавичский Рэбе",
+    "presidentTitle": "Личное обращение президента",
+    "presidentMessage": [
+      "Я верю, что каждый человек, которому дарованы возможности, способен создавать возможности для других.",
+      "Ханука напоминает нам: свет дан нам не для того, чтобы хранить его только для себя. Нам доверено делиться им.",
+      "Я приглашаю вас присоединиться к нам в Тель-Авиве на вечер, где щедрость становится наследием и где вместе мы можем изменить будущее следующего поколения."
+    ],
+    "presidentRole": "Основатель и президент",
+    "presidentName": "Judith Sorkina",
+    "impactTitle": "Наш вклад в цифрах",
+    "impactLabels": [
+      "Семей получают поддержку каждую неделю",
+      "Детей с аутизмом получают поддержку",
+      "Девочек в нашей образовательной инициативе",
+      "Гостей на наших крупнейших мероприятиях",
+      "Меценатов и благотворителей",
+      "Уникальных контактов, по оценке"
+    ],
+    "participationTitle": "Возможности участия",
+    "participationInspiration": "Станьте частью большего",
+    "participationNote": "Чтобы обсудить участие, бронирование стола или поддержку, свяжитесь с организаторами по телефону.",
+    "participationOptions": [
+      [
+        "Посетить гала-вечер",
+        "Регистрация и билет на праздничный вечер.",
+        "Уточнить участие"
+      ],
+      [
+        "Забронировать отдельный стол",
+        "Бронирование стола для ваших гостей.",
+        "Обсудить бронирование"
+      ],
+      [
+        "Стать меценатом",
+        "Индивидуальная благотворительная поддержка.",
+        "Обсудить поддержку"
+      ],
+      [
+        "Стать официальным партнёром",
+        "Возможности коммерческого партнёрства.",
+        "Обсудить партнёрство"
+      ],
+      [
+        "Поддержать школу",
+        "Отдельное пожертвование в поддержку школы.",
+        "Обсудить пожертвование"
+      ]
+    ],
+    "schoolTitle": "Поддержка школы",
+    "schoolName": "Школа для девочек «Бейт Хая Мушка», Кфар-Хабад",
+    "schoolText": "Благотворительная цель вечера: поддержка школы и её учениц. В программе мы познакомимся со школой через фильм о её работе.",
+    "schoolLink": "Познакомиться со школой",
+    "schoolSupport": "Обсудить поддержку",
+    "auctionTitle": "Наследие Рэбе и благотворительный аукцион",
+    "auctionSummary": "Благотворительный аукцион в поддержку школы.",
+    "auctionDetails": "О традиции и лотах",
+    "patronsTitle": "Меценаты и партнёры",
+    "patronsLink": "Обсудить партнёрство",
+    "programSectionTitle": "Программа вечера",
+    "wazeLink": "Waze",
+    "congressPlatform": "является международной платформой, объединяющей филантропов, меценатов, предпринимателей, общественных лидеров, мужчин, женщин и семьи вокруг благотворительности, еврейского наследия, духовных ценностей и социальной ответственности.",
+    "congressBelief": "Мы верим, что истинное лидерство измеряется не только личными достижениями, но и жизнями, которые мы меняем, возможностями, которые создаём, и светом, который привносим в этот мир.",
+    "congressSupport": "При поддержке благотворительного фонда горских евреев СТМЭГИ",
+    "congressAnniversary": "25 лет"
+  },
+  "en": {
+    "title": "Hanukkah 2026 at Hilton Tel Aviv",
+    "description": "10 December 2026 at 18:00. The seventh evening at Hilton Tel Aviv. Discover the evening, Black Tie dress code and guest information.",
+    "nav": [
+      "Our mission",
+      "Programme",
+      "Our story",
+      "Get involved"
+    ],
+    "language": "Language",
+    "menu": "Menu",
+    "skip": "Skip to content",
+    "blessing": "Moshiach now",
+    "invitation": "An invitation for you",
+    "introTitle": "An extraordinary evening.<br>A personal invitation.",
+    "introSub": "Light. Tradition. Moments that stay with us.",
+    "open": "Open your invitation",
+    "skipIntro": "Discover the evening",
+    "sealed": "For you. With warmth and light.",
+    "host": "First Women’s Jewish Congress",
+    "presents": "invites you",
+    "heroLine": "The Light That Unites Us",
+    "heroSub": "The seventh evening by the Mediterranean Sea. An evening of tradition, togetherness and new connections.",
+    "scroll": "Scroll to discover",
+    "aboutLabel": "A GATHERING ROOTED IN TRADITION",
+    "aboutTitle": "One Evening.<br><em>A Lasting Impact.</em>",
+    "aboutText": "We come together not simply to celebrate Hanukkah, but to transform gratitude into action, generosity into opportunity, and light into a brighter future.",
+    "aboutQuote": "“We saw the light<br>triumph over darkness.”",
+    "programLabel": "THE EVENING UNFOLDS",
+    "programTitle": "From the first candle<br><em>to the final note.</em>",
+    "programIntro": "Meaningful moments, music and the pleasure of being together.",
+    "program": [
+      [
+        "Welcome Reception",
+        "Welcoming guests in the atmosphere of an international gala evening. Photographs, pleasant conversation and new connections."
+      ],
+      [
+        "Guest Seating",
+        "Guests are invited to take their seats before the formal programme begins."
+      ],
+      [
+        "Hanukkah Candle Lighting",
+        "The spiritual heart of the evening: the ceremonial lighting of Hanukkah candles, symbolising light, faith, unity and continuity across generations."
+      ],
+      [
+        "Voices of the Next Generation",
+        "A performance by a boys’ choir."
+      ],
+      [
+        "Exclusive Kosher Gala Dinner",
+        "A festive kosher dinner and conversation with members of the international community, entrepreneurs, philanthropists and public figures."
+      ],
+      [
+        "Philanthropy & Legacy",
+        "A film about Beit Chaya Mushka Girls’ School, Kfar Chabad, and the presentation of a charitable initiative supporting the school."
+      ],
+      [
+        "The Rebbe’s Charity Auction",
+        "An auction dedicated to the legacy of the Lubavitcher Rebbe and the tradition of tzedakah, helping those in need. Its charitable purpose is to support Beit Chaya Mushka Girls’ School, Kfar Chabad."
+      ],
+      [
+        "Live Music & Distinguished Guests",
+        "Musical performances, a festive atmosphere and welcoming addresses from distinguished guests."
+      ],
+      [
+        "Exclusive Prize Draw",
+        "A festive prize draw and the conclusion of the official programme."
+      ]
+    ],
+    "dressWomen": "Ladies",
+    "dressMen": "Gentlemen",
+    "historyLabel": "OUR STORY",
+    "historyTitle": "Different cities.<br><em>The same light.</em>",
+    "historyIntro": "A glimpse of past gatherings: shared traditions, memorable moments and the people who make them extraordinary.",
+    "archive": "From our gatherings",
+    "cities": [
+      "Dubai",
+      "Baku",
+      "Moscow"
+    ],
+    "photoAlts": [
+      "Hanukkah candle lighting at the Dubai gathering in 2022",
+      "Women at the Hafrashat Challah gathering in Baku in 2022",
+      "Hafrashat Challah Women’s Front gathering in Moscow in 2023"
+    ],
+    "address": "205 HaYarkon Street, Independence Park, Tel Aviv, Israel",
+    "photoCredit": "Hotel photography",
+    "faqTitle": "Before we meet",
+    "faqs": [
+      [
+        "Should I confirm my attendance?",
+        "Please contact the organisers to discuss attendance arrangements and confirm your presence."
+      ],
+      [
+        "Which room is the event in?",
+        "The event will be held at Hilton Tel Aviv. Please ask the organisers for the room name and exact meeting point."
+      ],
+      [
+        "Can I ask about dietary or accessibility requirements?",
+        "Yes. Please let the organisers know about dietary requirements or assistance you may need in advance, so available arrangements can be discussed."
+      ]
+    ],
+    "contactLabel": "SEE YOU IN TEL AVIV",
+    "contactTitle": "Let there be<br><em>more light.</em>",
+    "contactText": "Contact the organisers to confirm your attendance or ask about the evening.",
+    "israel": "Israel",
+    "international": "International",
+    "organizers": "Organisers & partners",
+    "footer": "Hanukkah 2026 at Hilton Tel Aviv",
+    "thanks": "An evening of tradition, light and togetherness.",
+    "dressPhotoAlt": "A man in a tuxedo and a woman in an evening gown: Black Tie inspiration",
+    "dressWomenItems": [
+      "Elegant, modest evening attire."
+    ],
+    "dressMenItems": [
+      "Tuxedo or formal dark suit."
+    ],
+    "arrivalRoomNote": "Please confirm the event room and meeting point with the organisers before arriving.",
+    "drivingNote": "If driving, check parking arrangements with the hotel in advance.",
+    "photoEvents": [
+      "Hanukkah",
+      "Hafrashat Challah",
+      "Hafrashat Challah ‘Women’s Front’"
+    ],
+    "contactNav": "Contact",
+    "stmegiAlt": "STMEGI, 25 years",
+    "eventReport": "Event report",
+    "guestsTitle": "Guests at previous gatherings",
+    "guestsLabel": "At previous gatherings",
+    "guestsIntro": "Performances and encounters we remember.",
+    "atmosphereTitle": "The atmosphere",
+    "atmosphereLabel": "Details from past evenings",
+    "atmosphereAlts": [
+      "Festive table setting and interior lights",
+      "Flowers and challah-making supplies",
+      "Hall with prepared tables",
+      "Interior with the Hanukkah 2026 invitation on screen"
+    ],
+    "guestAlts": [
+      "Guest in a black hat speaking at a microphone at a previous gathering",
+      "Guest holding an award at a microphone beside a participant holding a certificate at a previous gathering",
+      "Singer holding a microphone on stage",
+      "Guest performing in a patterned jacket",
+      "Guest holding an award at a microphone",
+      "Guest wearing glasses during a performance",
+      "Guest wearing a black beret and holding a microphone",
+      "Guest speaking at a gathering"
+    ],
+    "venueName": "Hilton Tel Aviv",
+    "eventName": "Hanukkah",
+    "eventWord": "HANUKKAH",
+    "brandCity": "Tel Aviv",
+    "videoLink": "Video",
+    "relatedVideo": "Another gathering",
+    "congressDescriptor": "First Women’s Jewish",
+    "congressName": "Congress",
+    "venueArrivalTitle": "Before you arrive",
+    "venueLeisureTitle": "Before the evening",
+    "venueLeisureText": "Take a walk along the promenade and through Independence Park beside the hotel, or meet for coffee in the lobby. Check lobby visiting arrangements with the hotel.",
+    "venueContactLabel": "Contact the organisers",
+    "venueContactNote": "about attending, special requests or accessibility.",
+    "audioOn": "Turn music on",
+    "audioOff": "Turn music off",
+    "audioVolume": "Volume",
+    "audioError": "Music could not start. Please try again.",
+    "socialImageAlt": "Hanukkah 2026 in gold lettering against a midnight-blue background with soft rays of light.",
+    "programLinks": [
+      "Welcome",
+      "Candle lighting",
+      "Dinner & guests",
+      "Giving",
+      "Music",
+      "Celebration"
+    ],
+    "programOrderNote": "The order of the programme may change.",
+    "candlePhotoAlt": "Lighting Hanukkah candles at a previous gathering",
+    "welcomePhotoAlt": "Guests arriving and mingling on the red carpet at a previous event",
+    "auctionPhotoAlt": "Portrait of the Lubavitcher Rebbe, Rabbi Menachem Mendel Schneerson",
+    "programTimingNote": "Provisional schedule",
+    "auctionTradition": "The Rebbe gave visitors a dollar and encouraged them to give it to charity. Many kept the original bill as a memento of their encounter and donated another dollar instead, continuing a chain of good deeds.",
+    "auctionProvenance": "Preliminary information from the organisers lists 1984 and 1986 as the years the dollars were received. The provenance and final selection of lots are being confirmed.",
+    "auctionSourceLabel": "The tradition of the Rebbe’s dollars",
+    "rebbeCaption": "The Lubavitcher Rebbe",
+    "presidentTitle": "A Personal Message from the President",
+    "presidentMessage": [
+      "I believe that every person who has been blessed with opportunities has the ability to create opportunities for others.",
+      "Hanukkah reminds us that light is not something we keep for ourselves. It is something we are entrusted to share.",
+      "I invite you to join us in Tel Aviv for an evening where generosity becomes a legacy, and where together we can change the future of the next generation."
+    ],
+    "presidentRole": "Founder & President",
+    "presidentName": "Judith Sorkina",
+    "impactTitle": "Our Impact in Numbers",
+    "impactLabels": [
+      "Families supported weekly",
+      "Children with autism supported",
+      "Girls in our education initiative",
+      "Guests at our largest events",
+      "Patrons & philanthropists",
+      "Estimated unique contacts"
+    ],
+    "participationTitle": "Ways to Get Involved",
+    "participationInspiration": "Be Part of Something Greater",
+    "participationNote": "Please contact the organisers by phone to discuss attendance, table reservations or support.",
+    "participationOptions": [
+      [
+        "Attend the Gala",
+        "Registration and a ticket for the gala evening.",
+        "Ask about attending"
+      ],
+      [
+        "Reserve a Private Table",
+        "Reserve a table for your guests.",
+        "Enquire about a table"
+      ],
+      [
+        "Become a Patron",
+        "Individual philanthropic support.",
+        "Discuss patronage"
+      ],
+      [
+        "Become an Official Partner",
+        "Commercial partnership opportunities.",
+        "Discuss partnership"
+      ],
+      [
+        "Support the School",
+        "Make a separate donation to support the school.",
+        "Discuss a donation"
+      ]
+    ],
+    "schoolTitle": "Supporting the School",
+    "schoolName": "Beit Chaya Mushka Girls’ School, Kfar Chabad",
+    "schoolText": "The charitable purpose of the evening is to support the school and its pupils. A film in the evening’s programme will introduce the school and its work.",
+    "schoolLink": "Discover the school",
+    "schoolSupport": "Discuss supporting the school",
+    "auctionTitle": "The Rebbe’s Legacy & Charity Auction",
+    "auctionSummary": "A charity auction in support of the school.",
+    "auctionDetails": "Explore the tradition and lots",
+    "patronsTitle": "Patrons & Partners",
+    "patronsLink": "Discuss partnership",
+    "programSectionTitle": "The Evening’s Programme",
+    "wazeLink": "Waze",
+    "congressPlatform": "is an international platform bringing together philanthropists, patrons, entrepreneurs, community leaders, men, women and families around charity, Jewish heritage, spiritual values and social responsibility.",
+    "congressBelief": "We believe that true leadership is measured not only by personal achievements, but also by the lives we change, the opportunities we create and the light we bring into this world.",
+    "congressSupport": "With the support of STMEGI, the charitable foundation of Mountain Jews",
+    "congressAnniversary": "25 years"
+  },
+  "he": {
+    "title": "חנוכה 2026 בהילטון תל אביב",
+    "description": "10 בדצמבר 2026, בשעה 18:00. הערב השביעי בהילטון תל אביב. תוכנית הערב, קוד לבוש ומידע לאורחים.",
+    "nav": [
+      "המטרה שלנו",
+      "התוכנית",
+      "הסיפור שלנו",
+      "לקחת חלק"
+    ],
+    "language": "שפה",
+    "menu": "תפריט",
+    "skip": "דילוג לתוכן",
+    "blessing": "משיח עכשיו",
+    "invitation": "הזמנה אישית עבורכם",
+    "introTitle": "ערב מיוחד<br>מתחיל בהזמנה.",
+    "introSub": "אור. מסורת. רגעים שנשארים איתנו.",
+    "open": "פתיחת ההזמנה",
+    "skipIntro": "לגלות את הערב",
+    "sealed": "עבורכם. בחום ובאור.",
+    "host": "קונגרס הנשים היהודיות הראשון",
+    "presents": "מזמין אתכם",
+    "heroLine": "האור שמחבר בינינו.",
+    "heroSub": "הערב השביעי על שפת הים התיכון. ערב של מסורת, אחדות והיכרויות חדשות.",
+    "scroll": "גללו וגלו עוד",
+    "aboutLabel": "מפגש ברוח המסורת",
+    "aboutTitle": "ערב אחד.<br><em>השפעה שנשארת.</em>",
+    "aboutText": "אנחנו מתכנסים לא רק כדי לחגוג את חנוכה, אלא כדי להפוך הכרת תודה לעשייה, נדיבות להזדמנויות ואור לעתיד בהיר יותר.",
+    "aboutQuote": "״ראינו את האור<br>גובר על החושך.״",
+    "programLabel": "תוכנית הערב",
+    "programTitle": "מהנר הראשון<br><em>ועד הצליל האחרון.</em>",
+    "programIntro": "רגעים מרגשים, מוזיקה והשמחה להיות יחד.",
+    "program": [
+      [
+        "קבלת פנים חגיגית",
+        "קבלת האורחים באווירה של ערב גאלה בינלאומי. צילומים, שיחות נעימות והיכרויות חדשות."
+      ],
+      [
+        "התכנסות במקומות הישיבה",
+        "האורחים מוזמנים לתפוס את מקומותיהם לקראת תחילת התוכנית החגיגית."
+      ],
+      [
+        "הדלקת נרות חנוכה",
+        "הלב הרוחני של הערב: הדלקה חגיגית של נרות חנוכה, המסמלת אור, אמונה, אחדות והמשכיות בין הדורות."
+      ],
+      [
+        "קולות הדור הבא",
+        "הופעה של מקהלת בנים."
+      ],
+      [
+        "ארוחת גאלה כשרה ויוקרתית",
+        "ארוחת ערב כשרה וחגיגית ושיחות עם נציגי הקהילה הבינלאומית, יזמים, פילנתרופים ואישי ציבור."
+      ],
+      [
+        "נתינה ומורשת",
+        "סרט על בית הספר ״חיה מושקא״ והצגת יוזמת צדקה לתמיכה בו."
+      ],
+      [
+        "מכירה פומבית לצדקה של דולרים מהרבי",
+        "מכירה פומבית המוקדשת למורשתו של הרבי מליובאוויטש ולמסורת הצדקה, העזרה למי שזקוקים לה. מטרת הנתינה היא תמיכה בבית הספר ״חיה מושקא״."
+      ],
+      [
+        "מוזיקה חיה ואורחים נכבדים",
+        "הופעות מוזיקליות, אווירה חגיגית ודברי ברכה מפי אורחים נכבדים."
+      ],
+      [
+        "הגרלת פרסים מיוחדים",
+        "הגרלת מתנות חגיגית וסיום התוכנית הרשמית."
+      ]
+    ],
+    "dressWomen": "לנשים",
+    "dressMen": "לגברים",
+    "historyLabel": "הסיפור שלנו",
+    "historyTitle": "הערים משתנות.<br><em>האור נשאר.</em>",
+    "historyIntro": "מבט למפגשים הקודמים שלנו: מסורות משותפות, רגעים בלתי נשכחים והאנשים שהופכים אותם למיוחדים.",
+    "archive": "מארכיון המפגשים שלנו",
+    "cities": [
+      "דובאי",
+      "באקו",
+      "מוסקבה"
+    ],
+    "photoAlts": [
+      "הדלקת נרות חנוכה במפגש בדובאי בשנת 2022",
+      "נשים במפגש הפרשת חלה בבאקו בשנת 2022",
+      "מפגש הפרשת חלה חזית הנשים במוסקבה בשנת 2023"
+    ],
+    "address": "רחוב הירקון 205, גן העצמאות, תל אביב, ישראל",
+    "photoCredit": "צילום המלון",
+    "faqTitle": "לפני שניפגש",
+    "faqs": [
+      [
+        "האם צריך לאשר השתתפות?",
+        "אנא צרו קשר עם המארגנות כדי לברר את פרטי ההשתתפות ולאשר את הגעתכם."
+      ],
+      [
+        "באיזה אולם יתקיים האירוע?",
+        "האירוע יתקיים בהילטון תל אביב. יש לברר עם המארגנות את שם האולם ונקודת המפגש המדויקת."
+      ],
+      [
+        "אפשר לשאול על תזונה ונגישות?",
+        "כן. אנא עדכנו את המארגנות מראש בנוגע לצרכים תזונתיים או לסיוע נדרש, כדי לדון באפשרויות הקיימות."
+      ]
+    ],
+    "contactLabel": "נתראה בתל אביב",
+    "contactTitle": "שיהיה כאן<br><em>עוד אור.</em>",
+    "contactText": "לאישור ההשתתפות ולשאלות על הערב, צרו קשר עם המארגנות.",
+    "israel": "ישראל",
+    "international": "בינלאומי",
+    "organizers": "מארגנות ושותפים",
+    "footer": "חנוכה 2026 בהילטון תל אביב",
+    "thanks": "ערב של מסורת, אור ויחד.",
+    "dressPhotoAlt": "גבר בטוקסידו ואישה בשמלת ערב: השראה ללבוש Black Tie",
+    "dressWomenItems": [
+      "לבוש ערב אלגנטי וצנוע."
+    ],
+    "dressMenItems": [
+      "טוקסידו או חליפה כהה ורשמית."
+    ],
+    "arrivalRoomNote": "יש לברר עם המארגנות את שם האולם ונקודת המפגש לפני ההגעה.",
+    "drivingNote": "למגיעים ברכב, מומלץ לברר מראש את הסדרי החניה עם המלון.",
+    "photoEvents": [
+      "חנוכה",
+      "הפרשת חלה",
+      "הפרשת חלה ״חזית הנשים״"
+    ],
+    "contactNav": "יצירת קשר",
+    "stmegiAlt": "STMEGI, 25 שנה",
+    "eventReport": "על האירוע",
+    "guestsTitle": "אורחים ממפגשים קודמים",
+    "guestsLabel": "במפגשים קודמים",
+    "guestsIntro": "הופעות ומפגשים שנשארו בזיכרון.",
+    "atmosphereTitle": "אווירת המפגש",
+    "atmosphereLabel": "פרטים מערבים קודמים",
+    "atmosphereAlts": [
+      "שולחן חגיגי ותאורה בחלל",
+      "פרחים וציוד להכנת חלות",
+      "אולם עם שולחנות ערוכים",
+      "חלל האירוע עם הזמנה לחנוכה 2026 על המסך"
+    ],
+    "guestAlts": [
+      "אורח בכובע שחור נושא דברים ליד מיקרופון במפגש קודם",
+      "אורח עם פרס ליד מיקרופון ומשתתפת המחזיקה תעודה במפגש קודם",
+      "זמרת עם מיקרופון על הבמה",
+      "אורח מופיע בז׳קט מעוטר",
+      "אורח מחזיק פרס ליד מיקרופון",
+      "אורח עם משקפיים במהלך הופעה",
+      "אורחת בכומתה שחורה עם מיקרופון",
+      "אורחת נושאת דברים במפגש"
+    ],
+    "venueName": "הילטון תל אביב",
+    "eventName": "חנוכה",
+    "eventWord": "חנוכה",
+    "brandCity": "תל אביב",
+    "videoLink": "וידאו",
+    "relatedVideo": "מפגש נוסף",
+    "congressDescriptor": "הנשים היהודיות הראשון",
+    "congressName": "קונגרס",
+    "venueArrivalTitle": "לקראת ההגעה",
+    "venueLeisureTitle": "לפני תחילת הערב",
+    "venueLeisureText": "אפשר לטייל בטיילת ובגן העצמאות הסמוכים למלון, או להיפגש לקפה בלובי. יש לברר עם המלון את תנאי הביקור בלובי.",
+    "venueContactLabel": "צרו קשר עם המארגנות",
+    "venueContactNote": "בנוגע להשתתפות, בקשות מיוחדות או צורכי נגישות.",
+    "audioOn": "הפעלת מוזיקה",
+    "audioOff": "כיבוי מוזיקה",
+    "audioVolume": "עוצמת קול",
+    "audioError": "לא ניתן להפעיל את המוזיקה. נסו שוב.",
+    "socialImageAlt": "Hanukkah 2026 בכיתוב זהב על רקע כחול עמוק עם קרני אור רכות.",
+    "programLinks": [
+      "קבלת פנים",
+      "הדלקת נרות",
+      "ארוחה ואורחים",
+      "צדקה",
+      "מוזיקה",
+      "חגיגה"
+    ],
+    "programOrderNote": "סדר התוכנית עשוי להשתנות.",
+    "candlePhotoAlt": "הדלקת נרות חנוכה במפגש קודם",
+    "welcomePhotoAlt": "קבלת אורחים ושיחות על השטיח האדום באירוע קודם",
+    "auctionPhotoAlt": "דיוקן הרבי מליובאוויטש, רבי מנחם מנדל שניאורסון",
+    "programTimingNote": "לוח זמנים ראשוני",
+    "auctionTradition": "הרבי העניק למבקרים דולר ועודד אותם לתרום אותו לצדקה. רבים שמרו את השטר שקיבלו כמזכרת מהמפגש ותרמו דולר אחר במקומו, וכך המשיכו שרשרת של מעשים טובים.",
+    "auctionProvenance": "לפי מידע ראשוני מהמארגנים, שנות קבלת הדולרים הן 1984 ו־1986. פרטי קבלתם והרכב הפריטים במכירה עדיין בבירור.",
+    "auctionSourceLabel": "על מסורת הדולרים של הרבי",
+    "rebbeCaption": "הרבי מליובאוויטש",
+    "presidentTitle": "מסר אישי מהנשיאה",
+    "presidentMessage": [
+      "אני מאמינה שכל אדם שהתברך בהזדמנויות יכול ליצור הזדמנויות עבור אחרים.",
+      "חנוכה מזכיר לנו שאור אינו דבר שאנו שומרים לעצמנו. הוא דבר שהופקד בידינו כדי שנחלוק אותו עם אחרים.",
+      "אני מזמינה אתכם להצטרף אלינו בתל אביב לערב שבו נדיבות הופכת למורשת, ושבו יחד נוכל לשנות את עתידו של הדור הבא."
+    ],
+    "presidentRole": "מייסדת ונשיאה",
+    "presidentName": "Judith Sorkina",
+    "impactTitle": "ההשפעה שלנו במספרים",
+    "impactLabels": [
+      "משפחות המקבלות תמיכה מדי שבוע",
+      "ילדים עם אוטיזם המקבלים תמיכה",
+      "תלמידות ביוזמה החינוכית שלנו",
+      "אורחים באירועים הגדולים ביותר שלנו",
+      "פטרונים ופילנתרופים",
+      "אנשי קשר ייחודיים, לפי הערכה"
+    ],
+    "participationTitle": "דרכים לקחת חלק",
+    "participationInspiration": "היו חלק ממשהו גדול יותר",
+    "participationNote": "לפרטים על השתתפות, הזמנת שולחן או תמיכה, פנו למארגנים בטלפון.",
+    "participationOptions": [
+      [
+        "להשתתף בערב הגאלה",
+        "הרשמה וכרטיס לערב הגאלה.",
+        "לברר על השתתפות"
+      ],
+      [
+        "להזמין שולחן פרטי",
+        "הזמנת שולחן לאורחים שלכם.",
+        "לברר על הזמנת שולחן"
+      ],
+      [
+        "להפוך לתומכים",
+        "תמיכה פילנתרופית אישית.",
+        "לשוחח על תמיכה"
+      ],
+      [
+        "להפוך לשותפים רשמיים",
+        "אפשרויות לשותפות מסחרית.",
+        "לשוחח על שותפות"
+      ],
+      [
+        "לתמוך בבית הספר",
+        "תרומה נפרדת לתמיכה בבית הספר.",
+        "לשוחח על תרומה"
+      ]
+    ],
+    "schoolTitle": "תמיכה בבית הספר",
+    "schoolName": "בית הספר לבנות ״בית חיה מושקא״, כפר חב״ד",
+    "schoolText": "מטרת הצדקה של הערב היא לתמוך בבית הספר ובתלמידותיו. סרט שיוקרן במסגרת התוכנית יציג את בית הספר ואת עשייתו.",
+    "schoolLink": "להכיר את בית הספר",
+    "schoolSupport": "לשוחח על תמיכה בבית הספר",
+    "auctionTitle": "מורשת הרבי ומכירה פומבית לצדקה",
+    "auctionSummary": "מכירה פומבית לצדקה לתמיכה בבית הספר.",
+    "auctionDetails": "על המסורת והפריטים במכירה",
+    "patronsTitle": "תומכים ושותפים",
+    "patronsLink": "לשוחח על שותפות",
+    "programSectionTitle": "תוכנית הערב",
+    "wazeLink": "Waze",
+    "congressPlatform": "הוא פלטפורמה בינלאומית המאחדת פילנתרופים, תורמים, יזמים, מנהיגי קהילות, גברים, נשים ומשפחות סביב צדקה, מורשת יהודית, ערכים רוחניים ואחריות חברתית.",
+    "congressBelief": "אנו מאמינים שמנהיגות אמיתית נמדדת לא רק בהישגים אישיים, אלא גם בחיים שאנו משנים, בהזדמנויות שאנו יוצרים ובאור שאנו מביאים לעולם הזה.",
+    "congressSupport": "בתמיכת קרן הצדקה של יהודי ההרים סטמגי",
+    "congressAnniversary": "25 שנים"
+  }
+}

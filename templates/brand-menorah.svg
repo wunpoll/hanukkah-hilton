@@ -1,0 +1,55 @@
+<svg class="brand-menorah" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 96 108" width="40" height="46" fill="none" aria-hidden="true" focusable="false">
+<g id="brand-menorah-shape" stroke="currentColor" stroke-linecap="round" stroke-linejoin="round">
+<path d="M8 31v3l40 38 40 -38v-3" stroke-width="2.4"/>
+<path d="M10 34 48 69 86 34" stroke-width=".6" opacity=".45"/>
+<path d="M18 31v3l30 28 30 -28v-3" stroke-width="2.4"/>
+<path d="M20 34 48 59 76 34" stroke-width=".6" opacity=".45"/>
+<path d="M28 31v3l20 18 20 -18v-3" stroke-width="2.4"/>
+<path d="M30 34 48 49 66 34" stroke-width=".6" opacity=".45"/>
+<path d="M38 31v3l10 8 10 -8v-3" stroke-width="2.4"/>
+<path d="M40 34 48 39 56 34" stroke-width=".6" opacity=".45"/>
+<path d="M48 21v57" stroke-width="2.8"/>
+<path d="M46 28h4m-4 10h4m-4 10h4m-4 10h4m-4 10h4" stroke-width="1"/>
+<path d="M4 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M4 22h8m-6 12h4M8 17v4" stroke-width="1.3"/>
+<path d="M7 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M14 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M14 22h8m-6 12h4M18 17v4" stroke-width="1.3"/>
+<path d="M17 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M24 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M24 22h8m-6 12h4M28 17v4" stroke-width="1.3"/>
+<path d="M27 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M34 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M34 22h8m-6 12h4M38 17v4" stroke-width="1.3"/>
+<path d="M37 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M44 14h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M44 12h8m-6 12h4M48 7v4" stroke-width="1.3"/>
+<path d="M47 15v3" stroke-width=".7" opacity=".65"/>
+<path d="M54 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M54 22h8m-6 12h4M58 17v4" stroke-width="1.3"/>
+<path d="M57 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M64 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M64 22h8m-6 12h4M68 17v4" stroke-width="1.3"/>
+<path d="M67 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M74 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M74 22h8m-6 12h4M78 17v4" stroke-width="1.3"/>
+<path d="M77 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M84 24h8l-1 5q-3 3-6 0Z" fill="currentColor" fill-opacity=".16" stroke-width="1.2"/>
+<path d="M84 22h8m-6 12h4M88 17v4" stroke-width="1.3"/>
+<path d="M87 25v3" stroke-width=".7" opacity=".65"/>
+<path d="M45 77h6m-7 3h8M46 81c-3 4-2 7 0 10v3h4v-3c2-3 3-6 0-10Z" fill="currentColor" fill-opacity=".18" stroke-width="1.4"/>
+<path d="M48 82v10" stroke-width=".7" opacity=".65"/>
+<path d="M42 94h12l3 4H39Zm-6 4h24l4 5H32Z" fill="currentColor" fill-opacity=".14" stroke-width="1.4"/>
+<path d="M36 105h24m-17-6-1 3m6-3v3m5-3 1 3" stroke-width="1"/>
+</g>
+<defs>
+<radialGradient id="brand-cursor-gold" gradientUnits="userSpaceOnUse" cx="48" cy="54" r="720">
+<stop offset="0" stop-color="#fff0ba" stop-opacity="1"/>
+<stop offset="1" stop-color="#ebce8b" stop-opacity="0"/>
+</radialGradient>
+<mask id="brand-cursor-mask" maskUnits="userSpaceOnUse" x="0" y="0" width="96" height="108" style="mask-type:alpha">
+<use href="#brand-menorah-shape"/>
+</mask>
+</defs>
+<rect class="brand-glow-layer" x="0" y="0" width="96" height="108" fill="url(#brand-cursor-gold)" mask="url(#brand-cursor-mask)" pointer-events="none"/>
+</svg>

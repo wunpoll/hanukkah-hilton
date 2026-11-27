@@ -1,0 +1,16 @@
+BEGIN:VCALENDAR
+VERSION:2.0
+PRODID:-//Hanukkah Hilton//Invitation//EN
+CALSCALE:GREGORIAN
+BEGIN:VEVENT
+UID:hanukkah-2026-hilton-tel-aviv@hanukkahhilton2026.ru
+DTSTAMP:20261119T120000Z
+DTSTART:20261210T160000Z
+SUMMARY:Hanukkah 2026 - Hilton Tel Aviv
+LOCATION:Hilton Tel Aviv\, 205 HaYarkon Street\, Independence Park\, Tel Av
+ iv\, Israel
+DESCRIPTION:Black Tie. Contact organisers: +972507707812 / +79060990099
+URL:https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site
+STATUS:CONFIRMED
+END:VEVENT
+END:VCALENDAR

@@ -1,0 +1,176 @@
+{
+  "origin": "https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site",
+  "start": "2026-12-10T18:00:00",
+  "timezone": "Asia/Jerusalem",
+  "hotel_url": "https://www.hilton.com/en/hotels/tlvhitw-hilton-tel-aviv/",
+  "map_url": "https://www.google.com/maps/dir/?api=1&destination=Hilton+Tel+Aviv%2C+205+HaYarkon+Street%2C+Independence+Park%2C+Tel+Aviv%2C+Israel",
+  "congress_url": "https://fjwc.ru/",
+  "stmegi_url": "https://stmegi.com/",
+  "phones": {
+    "israel": {
+      "href": "+972507707812",
+      "label": "+972 50-770-7812"
+    },
+    "international": {
+      "href": "+79060990099",
+      "label": "+7 (906) 099-00-99"
+    }
+  },
+  "gallery": [
+    {
+      "file": "dubai.jpg",
+      "year": 2022,
+      "width": 1280,
+      "height": 853,
+      "report_url": "https://dubaipeople.ae/2023/01/25/yoka-iizuka-jewelry-house-and-the-first-jewish-womens-congress-organize-the-first-ever-hanukkah-miracle-gala-evening-in-dubai/",
+      "venue": {
+        "ru": "Four Seasons, Дубай",
+        "en": "Four Seasons, Dubai",
+        "he": "Four Seasons, דובאי"
+      },
+      "date": "2022-12-22",
+      "video_url": "https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D0%94%D1%83%D0%B1%D0%B0%D0%B5",
+      "video_source_title": "Афрашат Хала в Дубае",
+      "video_title": {
+        "ru": "Афрашат Хала в Дубае",
+        "en": "Hafrashat Challah in Dubai",
+        "he": "הפרשת חלה בדובאי"
+      }
+    },
+    {
+      "file": "baku.jpg",
+      "year": 2022,
+      "width": 2351,
+      "height": 1318,
+      "video_url": "https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D0%91%D0%B0%D0%BA%D1%83",
+      "video_source_title": "Афрашат Хала в Баку",
+      "video_title": {
+        "ru": "Афрашат Хала в Баку",
+        "en": "Hafrashat Challah in Baku",
+        "he": "הפרשת חלה בבאקו"
+      }
+    },
+    {
+      "file": "moscow.jpg",
+      "year": 2023,
+      "width": 1280,
+      "height": 853,
+      "report_url": "https://stmegi.com/article/pervyy-zhenskiy-evreyskiy-kongress-i-fond-stmegi-proveli-v-chest-26-iyara-meropriyatie-zhenskiy-fron",
+      "venue_url": "https://vinerpalace.ru/place/",
+      "venue": {
+        "ru": "Дворец гимнастики Ирины Винер",
+        "en": "Irina Viner Gymnastics Palace",
+        "he": "היכל ההתעמלות אירינה וינר"
+      },
+      "address": {
+        "ru": "Москва, ул. Лужники, 24, стр. 24",
+        "en": "24 Luzhniki Street, Building 24, Moscow",
+        "he": "רחוב לוז׳ניקי 24, בניין 24, מוסקבה"
+      },
+      "map_url": "https://www.google.com/maps/search/?api=1&query=Irina+Viner+Gymnastics+Palace+24+Luzhniki+Moscow",
+      "date": "2023-05-21",
+      "address_source": "https://vinerpalace.ru/contacts/",
+      "video_url": "https://fjwc.ru/initiatives/events#rec884043142:~:text=%D0%90%D1%84%D1%80%D0%B0%D1%88%D0%B0%D1%82%20%D0%A5%D0%B0%D0%BB%D0%B0%20%D0%B2%20%D1%87%D0%B5%D1%81%D1%82%D1%8C%2026%20%D0%B8%D1%8F%D1%80%D0%B0%205782%2F2022%20%D0%B3%D0%BE%D0%B4%D0%B0",
+      "video_source_title": "Афрашат Хала в честь 26 ияра 5782/2022 года",
+      "video_title": {
+        "ru": "Афрашат Хала в честь 26 ияра, 2022",
+        "en": "Hafrashat Challah for 26 Iyar, 2022",
+        "he": "הפרשת חלה לכבוד כ״ו באייר, 2022"
+      }
+    }
+  ],
+  "calendar_uid": "hanukkah-2026-hilton-tel-aviv@hanukkahhilton2026.ru",
+  "calendar_stamp": "20261119T120000Z",
+  "calendar_location": "Hilton Tel Aviv, 205 HaYarkon Street, Independence Park, Tel Aviv, Israel",
+  "atmosphere": [
+    {
+      "file": "atmosphere-7357.jpg",
+      "width": 1031,
+      "height": 1525,
+      "source": "IMG_7357.JPG"
+    },
+    {
+      "file": "atmosphere-7359.jpg",
+      "width": 1031,
+      "height": 1526,
+      "source": "IMG_7359.JPG"
+    },
+    {
+      "file": "atmosphere-7366.jpg",
+      "width": 1536,
+      "height": 1024,
+      "source": "IMG_7366.JPG"
+    },
+    {
+      "file": "atmosphere-7367-hanukkah-rays-v2.jpg",
+      "width": 1536,
+      "height": 1024,
+      "source": "IMG_7367.JPG"
+    }
+  ],
+  "guests": [
+    {
+      "file": "guest-7347-original.jpg",
+      "width": 1320,
+      "height": 862,
+      "source": "IMG_7347.JPG"
+    },
+    {
+      "file": "guest-7348-original.jpg",
+      "width": 1320,
+      "height": 847,
+      "source": "IMG_7348.JPG"
+    },
+    {
+      "file": "guest-7360-original.jpg",
+      "width": 1320,
+      "height": 848,
+      "source": "IMG_7360.JPG"
+    },
+    {
+      "file": "guest-7363-original.jpg",
+      "width": 1320,
+      "height": 838,
+      "source": "IMG_7363.JPG"
+    },
+    {
+      "file": "guest-7364-original.jpg",
+      "width": 1320,
+      "height": 822,
+      "source": "IMG_7364.JPG"
+    },
+    {
+      "file": "guest-7351-original.jpg",
+      "width": 1320,
+      "height": 840,
+      "source": "IMG_7351.JPG"
+    },
+    {
+      "file": "guest-7352-original.jpg",
+      "width": 1320,
+      "height": 1907,
+      "source": "IMG_7352.JPG"
+    },
+    {
+      "file": "guest-7349-original.jpg",
+      "width": 1320,
+      "height": 1952,
+      "source": "IMG_7349.JPG"
+    }
+  ],
+  "school_url": "https://beit-chaya-mushka-school.jurenites.chatgpt.site/",
+  "program_times": {
+    "welcome": "18:00",
+    "seating": "18:45",
+    "candles": "19:00"
+  },
+  "impact_values": [
+    320,
+    14,
+    150,
+    3500,
+    80,
+    14000
+  ],
+  "waze_url": "https://www.waze.com/live-map/directions/il/tel-aviv-district/tel-aviv-yafo/hilton-tel-aviv?to=place.ChIJTTKZgnZMHRURA7ZhchPQTdU"
+}
