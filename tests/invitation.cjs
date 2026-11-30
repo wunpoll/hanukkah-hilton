@@ -63,7 +63,9 @@ function assertFinished(app) {
   envelope.fire('pointerdown', { pointerType: 'touch', pointerId: 1, clientX: 50, clientY: 50 });
   envelope.fire('pointerup', { pointerType: 'touch', pointerId: 1, clientX: 50, clientY: 50 });
   assert.equal(app.$('#invitation').classList.contains('opening'), true, 'First touch opens the envelope');
-  app.advance(816);
+  app.advance(1200);
+  assert.equal(app.created.length, 0, 'No replacement sheet before the flap opens and pocket dissolves');
+  app.advance(46);
   assert.equal(app.created.filter(e => e.className === 'invitation-title-flight').length, 5, 'Title, year, date, time and hotel travel together');
   assert.ok(app.created.some(e => e.className === 'invitation-title-flight' && e.textContent === 'Hilton Tel Aviv'), 'Hotel text travels from the letter');
   assert.equal(app.animations.length, 7, 'Paper, tagline and five labels share one opening sequence');
@@ -115,7 +117,7 @@ function assertFinished(app) {
 {
   const app = setup();
   app.context.requestAnimationFrame = () => 0;
-  app.$('#open-invitation').fire('click'); app.advance(3300); assertFinished(app);
+  app.$('#open-invitation').fire('click'); app.advance(3700); assertFinished(app);
 }
 console.log('Invitation: touch, missing transitions, animation failure, menu bypass, reduced motion and cancelled touch passed.');
 
@@ -136,3 +138,21 @@ console.log('Invitation: touch, missing transitions, animation failure, menu byp
   link.fire('click');
   assert.equal(link.href, 'https://example.com/ru/', 'Language switches discard the old section');
 }
+
+(async () => {
+  const app = setup();
+  let finishExtraction;
+  const extraction = { playState: 'running', finished: new Promise(resolve => { finishExtraction = resolve; }) };
+  app.$('.letter').getAnimations = () => extraction.playState === 'running' ? [extraction] : [];
+  app.$('#open-invitation').fire('click');
+  app.advance(1500);
+  assert.equal(app.created.length, 0, 'A slow CSS extraction must finish before the replacement sheet is measured');
+  extraction.playState = 'finished';
+  finishExtraction();
+  await new Promise(resolve => setImmediate(resolve));
+  app.advance(16);
+  assert.equal(app.created.filter(e => e.className === 'invitation-title-flight').length, 5);
+  app.advance(1800);
+  assertFinished(app);
+  console.log('Invitation: delayed CSS extraction keeps the paper handoff synchronized.');
+})().catch(error => { console.error(error); process.exitCode = 1; });

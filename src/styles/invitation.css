@@ -92,7 +92,7 @@
   pointer-events: none;
 }
 .envelope-address { text-shadow: 0 1px 0 #0008; color: #d5bf93; }
-.letter {
+.letter,.invitation-paper-flight {
   isolation: isolate;
   background-image: var(--paper-grain), radial-gradient(ellipse at 22% 0%,#fffcf3,transparent 72%), linear-gradient(160deg,#f5eddb,#e4d8bf);
   background-size: 120px 120px,auto,auto;
@@ -103,10 +103,13 @@
   color: #283445;
   letter-spacing: normal;
   box-shadow: inset 0 0 0 4px #eadfc8, inset 0 0 0 5px #b99d6355, 0 2px 0 #d6c7a6, 0 4px 0 #b2a287, 0 10px 18px #0005;
-  /* Extraction starts only after the front flap has folded flat. */
-  transition: transform .8s cubic-bezier(.18,.65,.24,1) .4s;
 }
-.letter::before {
+.letter {
+  visibility: hidden;
+  /* The complete flap fold finishes before the paper becomes visible. */
+  transition: transform .55s cubic-bezier(.18,.65,.24,1) .68s;
+}
+.letter::before,.invitation-paper-flight::before {
   content: '';
   position: absolute;
   z-index: -1;
@@ -115,7 +118,7 @@
   box-shadow: inset 0 1px 0 #fff9;
   pointer-events: none;
 }
-.letter::after {
+.letter::after,.invitation-paper-flight::after {
   content: '';
   position: absolute;
   z-index: -1;
@@ -148,17 +151,31 @@
 .opening .envelope-flap { transform: scaleY(0); }
 .opening .envelope-flap-back { transform: scaleY(-1); }
 .opening .letter {
+  visibility: visible;
+  transition: visibility 0s .68s, transform .55s cubic-bezier(.18,.65,.24,1) .68s;
   transform: translateY(-57%);
   will-change: transform;
 }
 .opening .envelope { transform: translateY(0); }
+/* Dissolve the pocket before the paper changes coordinate systems, so its
+   previously covered lower edge never appears as a sudden rectangle. */
+.envelope-front,.envelope-back,.envelope-address {
+  transition: opacity .3s ease .88s;
+}
+.envelope-flap-back {
+  transition: transform .3s ease-out .38s, opacity .3s ease .88s;
+}
+.letter-mark { transition: opacity .2s ease .95s; }
+.opening .envelope-front,.opening .envelope-back,
+.opening .envelope-flap-back,.opening .envelope-address,
+.opening .letter-mark { opacity: 0; }
 .opening .intro-heading,.opening .intro-bottom { transition: opacity .3s ease; }
 @media(max-width:800px) {
   .header-blessing { margin-top: 34px; }
 }
 @media(max-width:600px) {
   .letter { padding: 10px; }
-  .letter::before { inset: 8px; }
+  .letter::before,.invitation-paper-flight::before { inset: 8px; }
 }
 @media(prefers-reduced-motion:reduce) {
   .envelope,.letter,.envelope-flap,.envelope-flap-back,.wax-seal,.envelope-flap::after { transition: none; }
@@ -168,7 +185,7 @@
 /* The paper expands behind independent text transitions. */
 .letter-datetime { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
 .letter-date,.letter-time { white-space: nowrap; }
-.paper-expanding .letter { visibility: hidden; }
+.paper-expanding .letter { visibility: hidden; transition: none; }
 .invitation-paper-flight {
   position: fixed;
   z-index: 60;
@@ -177,8 +194,8 @@
   pointer-events: none;
   transform-origin: 0 0;
   will-change: transform, opacity;
-  background: var(--paper-grain),linear-gradient(160deg,#f5eddb,#e4d8bf);
-  background-size: 120px 120px,auto;
+  /* Uses the exact same material, border and shadow as the extracted letter. */
+  box-sizing: border-box;
 }
 @media (prefers-reduced-motion:reduce) {
   .invitation-paper-flight { display: none; }

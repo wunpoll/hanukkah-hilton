@@ -179,6 +179,7 @@ function releaseRuntimeStyle(element) {
   let paperFlight = null, paperAnimation = null;
   let taglineFlight = null, taglineAnimation = null;
   let titleFlightStarted = false;
+  let extractionWaiting = false;
   const getSeen = () => { try { return sessionStorage.getItem('hanukkah-invitation-opened') === 'yes'; } catch { return false; } };
   const setSeen = () => { try { sessionStorage.setItem('hanukkah-invitation-opened','yes'); } catch {} };
   function clearTitleFlight(){
@@ -209,6 +210,7 @@ function releaseRuntimeStyle(element) {
     clearTimeout(completionTimer);
     clearTitleFlight();
     titleFlightStarted = false;
+    extractionWaiting = false;
     window.scrollTo({top:0,behavior:'instant'});
     intro.hidden = false;
     intro.classList.remove('opening','leaving','paper-expanding');
@@ -235,8 +237,23 @@ function releaseRuntimeStyle(element) {
     scheduleTextFit();
   }
   function flyInvitationTitle(){
-    if (!introRunning || titleFlightStarted || intro.hidden) return;
+    if (!introRunning || titleFlightStarted || extractionWaiting || intro.hidden) return;
+    // CSS animation clocks can lag timers during rendering work. Wait for the
+    // actual extraction and pocket fade before measuring the handoff rectangle.
+    const pending = [$('.letter'),$('.envelope-front'),$('.envelope-flap-back')]
+      .flatMap(element => element.getAnimations?.() || [])
+      .filter(animation => animation.playState === 'running' || animation.playState === 'pending');
+    if (pending.length) {
+      extractionWaiting = true;
+      Promise.allSettled(pending.map(animation => animation.finished)).then(() => {
+        extractionWaiting = false;
+        flyInvitationTitle();
+      });
+      return;
+    }
     titleFlightStarted = true;
+    clearTimeout(completionTimer);
+    completionTimer = setTimeout(finishIntro, 2000);
     try {
       const pairs = [
         {source:$('.letter-title'),target:$('.hero-word')},
@@ -369,10 +386,11 @@ function releaseRuntimeStyle(element) {
     introRunning=true;
     titleFlightStarted=false;
     openButton.disabled=true;
-    completionTimer=setTimeout(finishIntro,3200);
+    completionTimer=setTimeout(finishIntro,3600);
     intro.classList.add('opening');
-    // Begin the hand-off while the letter is still moving, without a resting pause.
-    openingTimer=setTimeout(flyInvitationTitle,800);
+    // Match the end of extraction (.68s delay + .55s movement). The pocket
+    // has dissolved before the sheet changes to viewport coordinates.
+    openingTimer=setTimeout(flyInvitationTitle,1230);
   }
   window.addEventListener('resize',()=>{if(titleFlights.length)finishIntro();},{passive:true});
   reduced.addEventListener('change',event=>{if(event.matches && introRunning)finishIntro();});
