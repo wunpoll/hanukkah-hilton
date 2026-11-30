@@ -11,7 +11,9 @@ python3 generate.py
 python3 -m http.server 8180 --bind 127.0.0.1 --directory dist
 ```
 
-Open http://127.0.0.1:8180/ru/. Stop with Ctrl+C.
+Open http://127.0.0.1:8180/ (English by default). Stop with Ctrl+C.
+
+Local domain on the configured Mac: `docker compose up -d`, then open http://hanukkahhilton2026.local. Docker Desktop must be running. Bonjour registration is managed by `local.hanukkah-hilton` in LaunchAgents.
 
 ## Edit
 
@@ -27,3 +29,5 @@ Enable Let's Encrypt with automatic renewal and HTTPS redirect in the hosting pa
 ## Archive
 
 Original website and media: [legacy/](legacy/README.md). Not part of the production build.
+
+Server source repository: `~/projects/hanukkah-hilton`. Public files: `~/www/hanukkahhilton2026.ru`, copied from `dist/`. No Git remote configured.
