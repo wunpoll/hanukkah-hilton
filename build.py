@@ -170,7 +170,7 @@ def render_page(lang, copy, event, start, mark):
             )
         gallery_tiles[group] = tiles
         values[f"{group}_gallery"] = "".join(tiles)
-    school_names = {"ru": "«Хая Мушка»", "en": "Beit Chaya Mushka Girls’ School, Kfar Chabad", "he": "״חיה מושקא״"}
+    school_names = {"ru": "«Бейт Хая Мушка»", "en": "Beit Chaya Mushka Girls’ School, Kfar Chabad", "he": "״חיה מושקא״"}
     school_name = text(school_names[lang])
     school_link = f'<a class="school-mention" href="{text(school_url)}">{school_name}</a>'
     chapter_ids = PROGRAM_CHAPTERS

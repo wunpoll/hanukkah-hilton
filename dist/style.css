@@ -2894,7 +2894,6 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 /* Page narrative: mission, school, president, programme, legacy, impact, history, partners, practical information. */
 .school-section { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--content-column-gap); padding-top: 0; }
 .school-copy { min-width: 0; }
-.school-copy h3 { font-size: 28px; line-height: 36px; margin: 0; }
 .school-copy .lead { margin-top: 24px; }
 .school-actions { display: flex; flex-wrap: wrap; gap: 16px 32px; margin-top: 24px; }
 .school-actions a,.patrons-section > p a,.program-auction-summary a { color: var(--gold); text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: var(--link-underline-offset); }

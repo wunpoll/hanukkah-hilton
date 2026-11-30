@@ -405,7 +405,14 @@ a[href] *,button,button * {
 .brand > span { line-height: 1; }
 .brand small.place-type { line-height: 14px; margin-top: 0; position: relative; top: 2px; }
 
-.school-mention { color: var(--gold); }
+.school-mention {
+  color: var(--gold);
+  font-family: var(--display-font);
+  font-size: 22px;
+  font-weight: 400;
+  line-height: 30px;
+  text-decoration-line: underline;
+}
 
 /* Standalone external text links reserve space for a quiet directional cue.
    Brand marks, inline prose links and phone links deliberately keep their layout. */
