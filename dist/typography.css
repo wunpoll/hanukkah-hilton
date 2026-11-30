@@ -6,7 +6,7 @@
   font-weight:100 700;
 
   font-style:normal;
-  font-display:optional;
+  font-display:swap;
 }
 
 :root {
@@ -246,18 +246,7 @@ a.scroll-cue[href] {
   a.scroll-cue[href] { transition: none; }
 }
 
-/* Text is always readable, including while fonts or JavaScript are unavailable. */
-/* A bounded failure path keeps content readable and prevents late font swaps. */
-html.typography-fallback {
-  --body-font: Arial,sans-serif;
-  --display-font: Georgia,'Times New Roman',serif;
-  --place-font: var(--display-font);
-  --date-font: var(--display-font);
-  --phone-font: 'SFMono-Regular',Consolas,monospace;
-  --sans: var(--body-font);
-  --serif: var(--display-font);
-}
-html.typography-fallback .dress-copy h2 { font-family: var(--display-font); }
+/* Native font stacks keep text readable while web fonts load or fail. */
 
 /* Brand is one event name plus a separate city line, without link underlining. */
 .brand-name { display: block; white-space: nowrap; letter-spacing: normal; }
@@ -280,7 +269,7 @@ a.brand[href]:is(:hover,:focus-visible) { color: #fff; }
   src: url('/assets/charis-sil-regular.woff2') format('woff2');
   font-weight: 400;
   font-style: normal;
-  font-display: optional;
+  font-display: swap;
 }
 /* Explicit wordmark sizing supplied by the organiser. */
 .congress-wordmark,

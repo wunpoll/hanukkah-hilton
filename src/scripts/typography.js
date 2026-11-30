@@ -106,27 +106,26 @@
   function scheduleTextFit(){cancelAnimationFrame(fitFrame);fitFrame=requestAnimationFrame(fitTextPairs);}
   window.addEventListener('resize',scheduleTextFit,{passive:true});
   let typographyReady = false;
-  function revealFittedText(useFallback = false) {
-    if (typographyReady) return;
-    typographyReady = true;
+  function revealFittedText() {
     clearTimeout(window.typographyDeadline);
-    if (useFallback) document.documentElement.classList.add('typography-fallback');
     cancelAnimationFrame(fitFrame);
-    // Synchronous measurement and reveal prevent a painted intermediate size.
+    // Fonts may arrive after the safety deadline. Always remeasure, including
+    // restoring sizes previously reduced to fit wider fallback glyphs.
     try { fitTextPairs(); }
     finally {
       document.documentElement.classList.remove('typography-pending');
-      document.dispatchEvent(new Event('typographyready'));
+      if (!typographyReady) {
+        typographyReady = true;
+        document.dispatchEvent(new Event('typographyready'));
+      }
     }
   }
-  document.addEventListener('typographytimeout', () => revealFittedText(true), { once: true });
-  if (document.documentElement.classList.contains('typography-fallback')) {
-    revealFittedText(true);
-  } else if (document.fonts) {
-    document.fonts.ready.then(() => {
-      const failed = [...document.fonts].some(face => face.status === 'error');
-      revealFittedText(failed);
-    }, () => revealFittedText(true));
+  // The deadline releases enhancements, never changes the chosen font family.
+  document.addEventListener('typographytimeout', revealFittedText, { once: true });
+  if (window.typographyTimedOut) revealFittedText();
+  if (document.fonts) {
+    document.fonts.ready.then(revealFittedText, revealFittedText);
+    document.fonts.addEventListener('loadingdone', scheduleTextFit);
   } else {
-    revealFittedText(true);
+    revealFittedText();
   }

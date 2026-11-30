@@ -20,7 +20,7 @@ window.addEventListener('error', function (event) {
       (event.target && event.target.tagName === 'SCRIPT')) window.recoverSite();
 }, true);
 window.typographyDeadline = setTimeout(function () {
-  document.documentElement.classList.add('typography-fallback');
+  window.typographyTimedOut = true;
   document.dispatchEvent(new Event('typographytimeout'));
 }, 4000);
 </script>
