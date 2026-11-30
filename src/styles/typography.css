@@ -90,7 +90,8 @@ html[lang=he] .letter-title,html[lang=he] .hero-word {
   line-height: 28px;
 }
 
-.hero-meta strong.date-type {
+.hero-meta strong.date-type,
+.congress-support-anniversary.date-type {
   font-family: var(--date-font);
   font-weight: 500;
   font-size: var(--date-size-hero);

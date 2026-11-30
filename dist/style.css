@@ -2950,7 +2950,6 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 .congress-support-anniversary {
   margin: 20px 0 0;
   color: #756f64;
-  font: 400 14px/22px var(--sans);
 }
 /* Preserve dark, readable lettering on the light sponsor panel. */
 .congress-support .cursor-ink.cursor-glow-active {
