@@ -2860,7 +2860,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 .president-letter { margin: 0; min-width: 0; }
 .president-letter blockquote { margin: 0; }
 .president-letter .lead { margin: 0 0 24px; }
-.president-signature { margin-top: 32px; text-align: start; }
+.president-signature { margin-top: 32px; margin-right: 40px; text-align: start; }
 .president-name { font-family: var(--serif); font-size: 28px; line-height: 32px; color: var(--gold); white-space: nowrap; }
 .president-role { font-family: var(--sans); font-size: 16px; line-height: 24px; color: var(--muted); }
 @media (max-width: 800px) { .president-message { grid-template-columns: minmax(0, 1fr); } }
