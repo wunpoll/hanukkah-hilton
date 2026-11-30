@@ -182,7 +182,6 @@ def render_page(lang, copy, event, start, mark):
             gallery = (
                 f'<section id="guests" class="program-guests" aria-label="{text(copy["guestsTitle"])}">'
                 f'<p class="eyebrow">{text(copy["guestsLabel"])}</p>'
-                f'<p>{text(copy["guestsIntro"])}</p>'
                 f'<div class="gallery guests-gallery" tabindex="0" role="region" aria-label="{text(copy["guestsTitle"])}">{values["guests_gallery"]}</div></section>'
             )
         media = ""
@@ -236,7 +235,7 @@ def render_page(lang, copy, event, start, mark):
             media = ""
             body_html = (
                 f'<div class="program-auction-summary"><p>{text(copy["auctionSummary"])}</p>'
-                f'<p><a href="#legacy-auction">{text(copy["auctionDetails"])}</a></p></div>'
+                '</div>'
             )
         if chapter_ids[index] in ("welcome", "candles", "giving"):
             heading = f'<div class="program-chapter-visual">{heading}{media}</div>'
