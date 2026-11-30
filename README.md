@@ -8,7 +8,7 @@ Static event website in EN / RU / HE, English by default. Python 3.9+ builds the
 | --- | --- | --- |
 | Local | http://hanukkahhilton2026.local/ | Docker nginx on this Mac, serving `dist/` |
 | Staging | https://staging.hanukkahhilton2026.ru/ | REG.RU, `31.31.197.39`, Let's Encrypt HTTPS |
-| Production | https://hanukkahhilton2026.ru/ | Existing live site, `151.248.117.131`; migration to REG.RU is pending |
+| Production | https://hanukkahhilton2026.ru/ | REG.RU, `31.31.197.39`, Let's Encrypt HTTPS |
 | OpenAI | https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/ | Separately published copy |
 
 Local edits do not automatically update staging, production, or OpenAI.
@@ -54,12 +54,14 @@ REG.RU server: `server292.hosting.reg.ru`, account `u3590863`. Paths below are r
 | Target | Source Git checkout | Public folder |
 | --- | --- | --- |
 | Staging | `~/projects/hanukkah-hilton-staging` (branch `staging`) | `~/www/staging.hanukkahhilton2026.ru/` |
-| Prepared production | `~/projects/hanukkah-hilton` (branch `main`) | `~/www/hanukkahhilton2026.ru/` |
+| Production | `~/projects/hanukkah-hilton` (branch `main`) | `~/www/hanukkahhilton2026.ru/` |
 
 Build, then copy only the contents of `dist/` into the target public folder. Never upload `.git`, source files, or `legacy/`. No Git remote or automatic deployment is configured.
 
-Production cutover is a separate step: set `event.json` origin to `https://hanukkahhilton2026.ru`, rebuild, configure the production site and trusted HTTPS in ISPmanager, then change production DNS. Keep production unchanged until cutover is approved.
+Production DNS (`@` and `www`) points to `31.31.197.39`. The canonical origin in `event.json` is `https://hanukkahhilton2026.ru`. Promote only the tested `dist/` build, never the whole staging public folder. Back up production before replacing files.
+
+TLS: `hanukkahhilton2026.ru_le1` in ISPmanager covers the root domain and `www`, valid until 2027-02-28. Issued using DNS validation; renewal may require fresh `_acme-challenge` TXT records in REG.RU. Check renewal before expiry.
 
 ## Archive
 
-Original website and media: [legacy/](legacy/README.md). Excluded from deployment.
+Original website and media: [legacy/](legacy/README.md). Available on staging at `/legacy/hanukkah-2026/`, excluded from production.
