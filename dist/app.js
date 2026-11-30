@@ -76,7 +76,7 @@ function releaseRuntimeStyle(element) {
       }
       // Programme titles share one size. Allow natural wrapping instead of
       // joining all three words (first and last pairs) into one unbreakable run.
-      if (block.matches('.program-list h3')) {
+      if (block.matches('.program-list h3,#school-title,#president-title')) {
         nodes.forEach(({node}) => {
           const value = node.data.replace(/\u00a0/g, ' ');
           if (value !== node.data) node.data = value;
@@ -124,7 +124,7 @@ function releaseRuntimeStyle(element) {
     elements.forEach(el=>{if(el.dataset.pairFit)runtimeStyle(el).removeProperty('font-size');});
     if(!measureContext)return;
     elements.forEach(el=>{
-      if(el.matches('.program-list h3,.date-type,.program-day') || !el.getClientRects().length)return;
+      if(el.matches('.program-list h3,.date-type,.program-day,#school-title,#president-title') || !el.getClientRects().length)return;
       const words=textForMeasurement(el).trim().split(/[ \t\r\n]+/).filter(Boolean);
       if(!words.length)return;
       const style=getComputedStyle(el);
