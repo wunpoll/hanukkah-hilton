@@ -539,8 +539,8 @@ svg {
 
 .letter-title {
   font-family: var(--serif);
-  font-size: 32px;
-  line-height: 34px;
+  font-size: 34px;
+  line-height: 36px;
   letter-spacing: 2px;
 }
 
@@ -1674,8 +1674,8 @@ html[dir=rtl] .hero h2 {
   }
 
   .letter-title {
-    font-size: 24px;
-    line-height: 26px;
+    font-size: 26px;
+    line-height: 28px;
   }
 
   .letter-mark .congress-mark {
