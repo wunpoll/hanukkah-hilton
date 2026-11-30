@@ -23,3 +23,7 @@ Rebuild after editing. Do not edit generated files; keep `dist/assets/`.
 
 Set `origin` in `event.json` to `https://hanukkahhilton2026.ru`, rebuild, then upload the contents of `dist/` to `www/hanukkahhilton2026.ru/`.
 Enable Let's Encrypt with automatic renewal and HTTPS redirect in the hosting panel.
+
+## Archive
+
+Original website and media: [legacy/](legacy/README.md). Not part of the production build.
