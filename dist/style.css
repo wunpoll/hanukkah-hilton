@@ -2917,13 +2917,15 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 .waze-link { color: inherit; }
 
 /* Congress mission follows the introduction without adding another headline. */
-.congress-about { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--content-column-gap); row-gap: 32px; padding-top: 0; }
-.congress-about > p { margin: 0; }
+.congress-about { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); column-gap: var(--content-column-gap); row-gap: 24px; align-items: start; padding-top: 0; }
+.congress-copy { min-width: 0; }
+.congress-copy > p { margin: 0; }
+.congress-copy > p + p { margin-top: 24px; }
 .congress-support {
-  grid-column: 1 / -1;
   position: relative;
-  margin-top: 16px;
-  padding: 48px 64px;
+  min-width: 0;
+  margin: 0;
+  padding: 32px;
   border: 1px solid #c2a064;
   background: #fbfaf7;
   color: #10233b;
@@ -2939,8 +2941,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 }
 .congress-support-name {
   color: #10233b;
-  max-width: 850px;
-  margin: 0 auto;
+  margin: 0;
   font-family: var(--display-font);
   font-size: 36px;
   line-height: 44px;
@@ -2957,7 +2958,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
   -webkit-text-fill-color: currentColor;
 }
 @media (max-width:800px) {
-  .congress-support { padding: 32px 24px; margin-top: 8px; }
+  .congress-support { padding: 28px 24px; }
   .congress-support-name { font-size: 28px; line-height: 34px; }
   .congress-support-anniversary { margin-top: 16px; }
 }
