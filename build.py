@@ -300,7 +300,7 @@ def main():
         document = render_page(lang, copy, event, start, mark)
         (DIST / lang).mkdir(exist_ok=True)
         (DIST / lang / "index.html").write_text(document, encoding="utf-8")
-        if lang == "ru":
+        if lang == "en":
             (DIST / "index.html").write_text(document, encoding="utf-8")
     build_calendar(event, start)
     (DIST / "robots.txt").write_text(f'User-agent: *\nAllow: /\nSitemap: {event["origin"]}/sitemap.xml\n', encoding="utf-8")

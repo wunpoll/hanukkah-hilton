@@ -42,6 +42,11 @@ class PageAudit(HTMLParser):
 
 
 class SiteTests(unittest.TestCase):
+    def test_root_defaults_to_english(self):
+        root = (build.DIST / 'index.html').read_text()
+        self.assertEqual(root, (build.DIST / 'en/index.html').read_text())
+        self.assertIn('<html lang="en"', root)
+
     def test_safe_rich_copy(self):
         self.assertEqual(build.rich('<em>Light</em><br><script>x</script>'),
                          '<em>Light</em><br>&lt;script&gt;x&lt;/script&gt;')
