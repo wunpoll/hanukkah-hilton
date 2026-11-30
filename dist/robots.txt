@@ -1,3 +1,3 @@
 User-agent: *
 Allow: /
-Sitemap: https://hanukkah-hilton-2026-evening.jurenites.chatgpt.site/sitemap.xml
+Sitemap: https://hanukkahhilton2026.ru/sitemap.xml
