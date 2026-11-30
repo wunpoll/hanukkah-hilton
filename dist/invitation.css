@@ -156,7 +156,7 @@
   .envelope:hover,.envelope:focus-visible { transform: none; }
 }
 
-/* The paper expands behind four independent text transitions. */
+/* The paper expands behind independent text transitions. */
 .letter-datetime { display: flex; justify-content: center; gap: 8px; flex-wrap: wrap; }
 .letter-date,.letter-time { white-space: nowrap; }
 .paper-expanding .letter { visibility: hidden; }
@@ -172,4 +172,20 @@
 }
 @media (prefers-reduced-motion:reduce) {
   .invitation-paper-flight { display: none; }
+}
+
+/* Only the envelope sequence reveals the tagline; scrolling never replays it. */
+.intro-active .hero-content > h2 { visibility: hidden; }
+.invitation-tagline-flight {
+  position: fixed;
+  z-index: 80;
+  pointer-events: none;
+  margin: 0;
+  padding: 0;
+  text-wrap: balance;
+  transform-origin: center;
+  opacity: 0;
+}
+@media (prefers-reduced-motion:reduce) {
+  .invitation-tagline-flight { display: none; }
 }

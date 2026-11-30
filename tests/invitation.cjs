@@ -59,12 +59,19 @@ function assertFinished(app) {
 }
 {
   const app = setup(); const envelope = app.$('#open-invitation');
+  app.$('.letter .place-type').textContent = 'Hilton Tel Aviv';
   envelope.fire('pointerdown', { pointerType: 'touch', pointerId: 1, clientX: 50, clientY: 50 });
   envelope.fire('pointerup', { pointerType: 'touch', pointerId: 1, clientX: 50, clientY: 50 });
   assert.equal(app.$('#invitation').classList.contains('opening'), true, 'First touch opens the envelope');
   app.advance(816);
-  assert.equal(app.created.filter(e => e.className === 'invitation-title-flight').length, 4, 'Title, year, date and time travel together');
-  assert.equal(app.animations.length, 1, 'Paper expands once');
+  assert.equal(app.created.filter(e => e.className === 'invitation-title-flight').length, 5, 'Title, year, date, time and hotel travel together');
+  assert.ok(app.created.some(e => e.className === 'invitation-title-flight' && e.textContent === 'Hilton Tel Aviv'), 'Hotel text travels from the letter');
+  assert.equal(app.animations.length, 2, 'Paper and tagline share one opening sequence');
+  const tagline = app.animations[1];
+  assert.equal(tagline.frames[0].opacity, 0, 'Tagline begins invisible');
+  assert.equal(tagline.frames.at(-1).opacity, 1, 'Tagline finishes fully visible');
+  assert.equal(tagline.frames.at(-1).transform, 'translateY(0) scale(1)', 'Tagline lands without a second transform');
+  assert.equal(tagline.options.duration, app.animations[0].options.duration, 'Tagline finishes with the paper');
   const transformFrames = app.animations[0].frames.filter(frame => frame.transform);
   assert.equal(transformFrames.length, 2, 'Paper has no intermediate stop or hold');
   assert.equal(transformFrames.at(-1).offset, 1, 'Paper keeps moving until the text transition ends');
@@ -78,7 +85,7 @@ function assertFinished(app) {
   app.advance(1800); assertFinished(app); // No transitionend events are dispatched.
   assert.ok(app.created.every(e => e.removed), 'Temporary layers are removed');
   assert.ok(app.$('.hero-word').classList.contains('invitation-landed'), 'Heading keeps its reveal exemption after the flight is cleaned up');
-  assert.equal(app.animations[0].cancelled, true);
+  assert.ok(app.animations.every(animation => animation.cancelled), 'All opening animations are cleaned up');
 }
 {
   const app = setup({ brokenStyles: true });

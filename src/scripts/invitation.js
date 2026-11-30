@@ -5,6 +5,7 @@
   let introRunning = false;
   let titleFlights = [], openingTimer, flightTimer, flightFrame, completionTimer;
   let paperFlight = null, paperAnimation = null;
+  let taglineFlight = null, taglineAnimation = null;
   let titleFlightStarted = false;
   const getSeen = () => { try { return sessionStorage.getItem('hanukkah-invitation-opened') === 'yes'; } catch { return false; } };
   const setSeen = () => { try { sessionStorage.setItem('hanukkah-invitation-opened','yes'); } catch {} };
@@ -12,6 +13,13 @@
     clearTimeout(openingTimer);clearTimeout(flightTimer);cancelAnimationFrame(flightFrame);
     if (paperAnimation) paperAnimation.cancel();
     paperAnimation = null;
+    if (taglineAnimation) taglineAnimation.cancel();
+    taglineAnimation = null;
+    if (taglineFlight) {
+      try { releaseRuntimeStyle(taglineFlight); } catch {}
+      taglineFlight.remove();
+    }
+    taglineFlight = null;
     if (paperFlight) {
       try { releaseRuntimeStyle(paperFlight); } catch {}
       paperFlight.remove();
@@ -63,14 +71,15 @@
         {source:$('.letter-title'),target:$('.hero-word')},
         {source:$('.letter-year'),target:$('.hero-year')},
         {source:$('.letter-date'),target:$('.hero-date > .date-type')},
-        {source:$('.letter-time'),target:$('.hero-time')}
+        {source:$('.letter-time'),target:$('.hero-time')},
+        {source:$('.letter .place-type'),target:$('.hero-location .hotel-mention')}
       ];
       // Keep the destination still before measuring and after the flight ends.
       // Removing title-flight-active must not restart the scroll reveal animation.
       pairs[0].target.closest('h1').classList.add('invitation-landed', 'visible');
       fitTextPairs();
       const paperRect = $('.letter').getBoundingClientRect();
-      // Capture text before hiding the paper and the four destination labels.
+      // Capture text before hiding the paper and the destination labels.
       for (const {source,target} of pairs) {
         const from=source.getBoundingClientRect(),to=target.getBoundingClientRect();
         const sourceStyle=getComputedStyle(source),targetStyle=getComputedStyle(target);
@@ -89,6 +98,26 @@
         });
         document.body.append(element);
       }
+      // The tagline is not printed on the letter. Reveal a temporary copy with
+      // a uniform scale and vertical drift, keeping its final line breaks intact.
+      const tagline = $('.hero-content > h2');
+      const taglineRect = tagline.getBoundingClientRect();
+      const taglineStyle = getComputedStyle(tagline);
+      taglineFlight = document.createElement('span');
+      taglineFlight.className = 'invitation-tagline-flight';
+      taglineFlight.textContent = tagline.textContent;
+      taglineFlight.setAttribute('aria-hidden','true');
+      Object.assign(runtimeStyle(taglineFlight), {
+        left: taglineRect.left+'px', top: taglineRect.top+'px',
+        width: taglineRect.width+'px',
+        fontFamily: taglineStyle.fontFamily, fontWeight: taglineStyle.fontWeight,
+        fontStyle: taglineStyle.fontStyle, fontSize: taglineStyle.fontSize,
+        lineHeight: taglineStyle.lineHeight, letterSpacing: taglineStyle.letterSpacing,
+        textAlign: taglineStyle.textAlign, direction: taglineStyle.direction,
+        color: taglineStyle.color
+      });
+      document.body.append(taglineFlight);
+      const taglineScale = Math.min(.9, Math.max(.65, paperRect.width / Math.max(1,taglineRect.width)));
       // A separate paper surface grows using only transform and opacity.
       // Its contents travel independently, so the lettering is never stretched.
       paperFlight=document.createElement('div');
@@ -98,7 +127,7 @@
       Object.assign(runtimeStyle(paperFlight),{
         width:paperRect.width+'px',height:paperRect.height+'px'
       });
-      // Fit the final sheet around all four text destinations. Using the same
+      // Fit the final sheet around all text destinations. Using the same
       // interpolation for both keeps the travelling text within its paper edges.
       const destinations=titleFlights.map(({to})=>to);
       const left=Math.min(...destinations.map(r=>r.left))-24;
@@ -132,6 +161,10 @@
             {opacity:1,offset:fadeEnd*.2},
             {opacity:0,offset:fadeEnd},
             {transform:end,opacity:0,offset:1}
+          ],{duration:1600,easing:'cubic-bezier(.25,.35,.55,1)',fill:'both'});
+          taglineAnimation = taglineFlight.animate([
+            {transform:`translateY(32px) scale(${taglineScale})`,opacity:0},
+            {transform:'translateY(0) scale(1)',opacity:1}
           ],{duration:1600,easing:'cubic-bezier(.25,.35,.55,1)',fill:'both'});
           titleFlights.forEach(({element,to,targetStyle})=>{
             Object.assign(runtimeStyle(element),{

@@ -2310,7 +2310,7 @@ html {
   color: inherit;
 }
 
-.title-flight-active :is(.letter-title,.letter-year,.letter-date,.letter-time,.hero-word,.hero-year,.hero-date > .date-type,.hero-time) {
+.title-flight-active :is(.letter-title,.letter-year,.letter-date,.letter-time,.letter .place-type,.hero-word,.hero-year,.hero-date > .date-type,.hero-time,.hero-location .hotel-mention) {
   visibility: hidden;
 }
 
