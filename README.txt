@@ -220,7 +220,7 @@ Portrait source/license: licenses/rebbe-portrait.txt.
 Tzedakah explanation: https://www.chabad.org/therebbe/article_cdo/aid/4632810/jewish/What-Does-a-Dollar-From-the-Rebbe-Represent.htm
 
 PRESIDENT'S MESSAGE (26 November 2026)
-English message and the spelling Judith Sorkina supplied by the user.
+English message and the spelling Judit Sorkin supplied by the user.
 RU and HE translations added. No claim of independent name verification.
 Official portrait and handwritten signature have not been supplied; no substitute image is shown.
 The attribution uses the supplied name and title in text.
