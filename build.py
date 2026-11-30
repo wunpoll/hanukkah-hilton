@@ -200,8 +200,12 @@ def render_page(lang, copy, event, start, mark):
         if chapter_ids[index] == "giving":
             media = (
                 '<figure class="program-single-photo program-rebbe-photo">'
-                f'<img src="/assets/lubavitcher-rebbe-portrait.jpg" alt="{text(copy["auctionPhotoAlt"])}" '
+                '<picture>'
+                '<source type="image/webp" srcset="/assets/lubavitcher-rebbe-portrait-1x.webp 1x, /assets/lubavitcher-rebbe-portrait-2x.webp 2x, /assets/lubavitcher-rebbe-portrait-3x.webp 3x">'
+                f'<img src="/assets/lubavitcher-rebbe-portrait-1x.jpg" alt="{text(copy["auctionPhotoAlt"])}" '
+                'srcset="/assets/lubavitcher-rebbe-portrait-1x.jpg 1x, /assets/lubavitcher-rebbe-portrait-2x.jpg 2x, /assets/lubavitcher-rebbe-portrait-3x.jpg 3x" '
                 'width="990" height="1400" loading="lazy" decoding="async" draggable="false">'
+                '</picture>'
                 f'<figcaption><span class="president-name">{text(copy["rebbeCaption"])}</span><br>'
                 '<a href="https://commons.wikimedia.org/wiki/File:Menachem_Mendel_Schneerson.jpg" target="_blank" rel="noopener">Wikimedia Commons, <bdi>יחי המלך המשיח770</bdi>, Artem.G</a><br>'
                 '<a href="https://creativecommons.org/licenses/by-sa/4.0/" target="_blank" rel="noopener">CC BY-SA 4.0</a></figcaption></figure>'

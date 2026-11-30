@@ -2905,7 +2905,7 @@ html[dir="rtl"] .eyebrow { letter-spacing: normal; }
 .auction-content .program-single-photo { margin: 0; }
 .auction-content p { font-size: 18px; line-height: 30px; margin-top: 24px; }
 .patrons-section { padding-top: 0; }
-.patrons-section .partners { justify-content: flex-start; margin-top: 40px; }
+.patrons-section .partners { justify-content: center; margin-top: 40px; }
 #patrons-title { text-align: center; }
 @media (max-width: 800px) {
   .school-section,.auction-content { grid-template-columns: minmax(0, 1fr); gap: 32px; }
