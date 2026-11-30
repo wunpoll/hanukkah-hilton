@@ -2,3 +2,10 @@
 __pycache__/
 *.tar.gz
 qa/
+
+*.pyc
+.env
+.env.*
+*.pem
+*.key
+.openai/
