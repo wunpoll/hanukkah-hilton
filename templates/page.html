@@ -12,7 +12,7 @@ window.recoverSite = function () {
   var invitation = document.getElementById('invitation');
   if (invitation) invitation.hidden = true;
   document.querySelectorAll('[inert]').forEach(function (element) { element.removeAttribute('inert'); });
-  document.querySelectorAll('.invitation-title-flight,.invitation-paper-flight').forEach(function (element) { element.remove(); });
+  document.querySelectorAll('.invitation-title-flight,.invitation-paper-flight,.invitation-tagline-flight').forEach(function (element) { element.remove(); });
   document.querySelectorAll('.cursor-glow-active').forEach(function (element) { element.classList.remove('cursor-glow-active'); });
 };
 window.addEventListener('error', function (event) {
@@ -44,7 +44,7 @@ ${font_preloads}<meta name="viewport" content="width=device-width, initial-scale
 <div class="intro-corners"><span>${copy_blessing}</span></div>
 <div class="intro-heading">
 <h2>${copy_introTitle}</h2></div>
-<div class="envelope-wrap"><button class="envelope" id="open-invitation" aria-label="${copy_open}"><span class="envelope-back"></span><span class="letter" aria-hidden="true"><span class="letter-mark">${mark}</span><span class="letter-title">${copy_eventWord}</span><span class="letter-year event-year">${event_year}</span><span class="letter-datetime date-type"><span class="letter-date">${copy_date}</span><span class="letter-time" dir="ltr">${event_time}</span></span><span class="place-type">${copy_venueName}</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal"><img src="/assets/original-seal.png" alt="" width="1254" height="1254"></span><span class="envelope-address">${copy_sealed}</span></button></div>
+<div class="envelope-wrap"><button class="envelope" id="open-invitation" aria-label="${copy_open}"><span class="envelope-back"></span><span class="envelope-flap-back" aria-hidden="true"></span><span class="letter" aria-hidden="true"><span class="letter-mark">${mark}</span><span class="letter-title">${copy_eventWord}</span><span class="letter-year event-year">${event_year}</span><span class="letter-datetime date-type"><span class="letter-date">${copy_date}</span><span class="letter-time" dir="ltr">${event_time}</span></span><span class="place-type">${copy_venueName}</span></span><span class="envelope-front"></span><span class="envelope-flap"></span><span class="wax-seal"><img src="/assets/original-seal.png" alt="" width="1254" height="1254"></span><span class="envelope-address">${copy_sealed}</span></button></div>
 <div class="intro-bottom"><button class="intro-skip">${copy_open}</button></div>
 <div class="intro-edition">${copy_venueName} <span class="date-type">${copy_date}</span></div></section>
 

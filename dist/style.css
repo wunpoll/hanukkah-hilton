@@ -429,7 +429,6 @@ svg {
 .envelope-wrap {
   width: 72%;
   max-width: 560px;
-  perspective: 1400px;
   position: relative;
   margin: 18px 0 26px;
 }
@@ -442,7 +441,6 @@ svg {
   transform: rotate(0);
   transition: transform .65s;
   isolation: isolate;
-  filter: drop-shadow(0 30px 34px #0008);
   padding: 0;
 }
 
@@ -471,7 +469,7 @@ svg {
   clip-path: polygon(0 100%,50% 48%,100% 100%);
 }
 
-.envelope-flap {
+.envelope-flap,.envelope-flap-back {
   position: absolute;
   left: 0;
   right: 0;
@@ -481,8 +479,6 @@ svg {
   z-index: 4;
   clip-path: polygon(0 0,100% 0,50% 100%);
   transform-origin: top;
-  transition: transform .9s ease,z-index 0s .4s;
-  backface-visibility: visible;
 }
 
 .wax-seal {
@@ -588,11 +584,6 @@ svg {
 .opening .wax-seal {
   opacity: 0;
   transform: translate(-50%,-50%) scale(1.2);
-}
-
-.opening .envelope-flap {
-  transform: rotateX(180deg);
-  z-index: 1;
 }
 
 .opening .letter {
@@ -2328,9 +2319,12 @@ html {
   white-space: nowrap;
   direction: ltr;
   transform: translate(-50%,-50%);
+  transform-origin: center;
+  will-change: transform;
   margin: 0;
   padding: 0;
-  transition: left 1.6s cubic-bezier(.25,.35,.55,1),top 1.6s cubic-bezier(.25,.35,.55,1),font-size 1.6s cubic-bezier(.25,.35,.55,1),line-height 1.6s cubic-bezier(.25,.35,.55,1),letter-spacing 1.6s cubic-bezier(.25,.35,.55,1),color .7s ease .7s;
+  /* Keep dark ink readable until the paper starts dissolving. */
+  transition: color .7s ease .7s;
 }
 
 @media(prefers-reduced-motion:reduce) {

@@ -66,7 +66,12 @@ function assertFinished(app) {
   app.advance(816);
   assert.equal(app.created.filter(e => e.className === 'invitation-title-flight').length, 5, 'Title, year, date, time and hotel travel together');
   assert.ok(app.created.some(e => e.className === 'invitation-title-flight' && e.textContent === 'Hilton Tel Aviv'), 'Hotel text travels from the letter');
-  assert.equal(app.animations.length, 2, 'Paper and tagline share one opening sequence');
+  assert.equal(app.animations.length, 7, 'Paper, tagline and five labels share one opening sequence');
+  for (const flight of app.animations.slice(2)) {
+    assert.equal(flight.options.duration, 1600);
+    assert.ok(flight.frames.every(frame => !('fontSize' in frame) && !('left' in frame) && !('top' in frame)), 'Text movement never animates layout properties');
+    assert.ok(flight.frames.at(-1).transform.endsWith('scale(1)'), 'Labels land at their native final size');
+  }
   const tagline = app.animations[1];
   assert.equal(tagline.frames[0].opacity, 0, 'Tagline begins invisible');
   assert.equal(tagline.frames.at(-1).opacity, 1, 'Tagline finishes fully visible');

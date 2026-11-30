@@ -82,6 +82,8 @@
     return display.startsWith('inline') ? value : '\n' + value + '\n';
   }
   function fitTextPairs(){
+    // Keep destination metrics fixed while the invitation's text is travelling.
+    if (document.body.classList.contains('title-flight-active')) return;
     const elements=$$('h1,h2,h3,h4,p,figcaption,summary,address,.dress-details li,.program-day,.letter-title,.hero-meta strong');
     elements.forEach(el=>{if(el.dataset.pairFit)runtimeStyle(el).removeProperty('font-size');});
     if(!measureContext)return;

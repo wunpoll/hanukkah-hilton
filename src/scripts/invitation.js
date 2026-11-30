@@ -25,7 +25,8 @@
       paperFlight.remove();
     }
     paperFlight = null;
-    titleFlights.forEach(({element})=>{
+    titleFlights.forEach(({element,animation})=>{
+      if (animation) animation.cancel();
       try { releaseRuntimeStyle(element); } catch {}
       element.remove();
     });
@@ -64,8 +65,6 @@
   function flyInvitationTitle(){
     if (!introRunning || titleFlightStarted || intro.hidden) return;
     titleFlightStarted = true;
-    // Finish even if a transition, stylesheet or animation frame fails on a device.
-    flightTimer = setTimeout(finishIntro, 1680);
     try {
       const pairs = [
         {source:$('.letter-title'),target:$('.hero-word')},
@@ -77,24 +76,37 @@
       // Keep the destination still before measuring and after the flight ends.
       // Removing title-flight-active must not restart the scroll reveal animation.
       pairs[0].target.closest('h1').classList.add('invitation-landed', 'visible');
-      fitTextPairs();
       const paperRect = $('.letter').getBoundingClientRect();
-      // Capture text before hiding the paper and the destination labels.
-      for (const {source,target} of pairs) {
-        const from=source.getBoundingClientRect(),to=target.getBoundingClientRect();
-        const sourceStyle=getComputedStyle(source),targetStyle=getComputedStyle(target);
+      // Measure once, before creating layers. Final-size glyphs move with a
+      // transform instead of relaying out left/top/font-size on every frame.
+      const textStyle = element => {
+        const computed = getComputedStyle(element);
+        return Object.fromEntries(['fontFamily','fontWeight','fontStyle','fontVariantNumeric',
+          'fontSize','lineHeight','letterSpacing','color','direction'].map(key=>[key,computed[key]]));
+      };
+      const measurements = pairs.map(({source,target}) => ({
+        source, to: target.getBoundingClientRect(), from: source.getBoundingClientRect(),
+        sourceStyle: textStyle(source), targetStyle: textStyle(target)
+      }));
+      for (const {source,from,to,sourceStyle,targetStyle} of measurements) {
         const element=document.createElement('span');
         element.className='invitation-title-flight';
         element.textContent=source.textContent.trim();
         element.setAttribute('aria-hidden','true');
-        titleFlights.push({element,to,targetStyle});
+        const scale = parseFloat(sourceStyle.fontSize) / parseFloat(targetStyle.fontSize);
+        const dx = from.left + from.width/2 - to.left - to.width/2;
+        const dy = from.top + from.height/2 - to.top - to.height/2;
+        const fromTransform = `translate(-50%,-50%) translate3d(${dx}px,${dy}px,0) scale(${scale})`;
+        const toTransform = 'translate(-50%,-50%) translate3d(0,0,0) scale(1)';
+        titleFlights.push({element,to,fromTransform,toTransform,
+          fromColor:sourceStyle.color,toColor:targetStyle.color,animation:null});
         Object.assign(runtimeStyle(element),{
-          left:(from.left+from.width/2)+'px',top:(from.top+from.height/2)+'px',
-          fontFamily:sourceStyle.fontFamily,fontWeight:sourceStyle.fontWeight,
-          fontStyle:sourceStyle.fontStyle,fontVariantNumeric:sourceStyle.fontVariantNumeric,
-          fontSize:sourceStyle.fontSize,lineHeight:sourceStyle.lineHeight,
-          letterSpacing:sourceStyle.letterSpacing==='normal'?'0px':sourceStyle.letterSpacing,
-          color:sourceStyle.color,direction:sourceStyle.direction
+          left:(to.left+to.width/2)+'px',top:(to.top+to.height/2)+'px',
+          fontFamily:targetStyle.fontFamily,fontWeight:targetStyle.fontWeight,
+          fontStyle:targetStyle.fontStyle,fontVariantNumeric:targetStyle.fontVariantNumeric,
+          fontSize:targetStyle.fontSize,lineHeight:targetStyle.lineHeight,
+          letterSpacing:targetStyle.letterSpacing==='normal'?'0px':targetStyle.letterSpacing,
+          color:sourceStyle.color,direction:targetStyle.direction,transform:fromTransform
         });
         document.body.append(element);
       }
@@ -151,9 +163,10 @@
       Object.assign(runtimeStyle(paperFlight),{transform:start});
       document.body.classList.add('title-flight-active');
       intro.classList.add('paper-expanding','leaving');
-      titleFlights.forEach(({element})=>element.getBoundingClientRect());
       flightFrame=requestAnimationFrame(()=>{
         if(!titleFlights.length)return;
+        // Start the deadline with the actual motion, not before layout measurements.
+        flightTimer=setTimeout(finishIntro,1680);
         try {
           // Only the endpoints carry transforms: no intermediate stop or hold.
           paperAnimation=paperFlight.animate([
@@ -166,13 +179,12 @@
             {transform:`translateY(32px) scale(${taglineScale})`,opacity:0},
             {transform:'translateY(0) scale(1)',opacity:1}
           ],{duration:1600,easing:'cubic-bezier(.25,.35,.55,1)',fill:'both'});
-          titleFlights.forEach(({element,to,targetStyle})=>{
-            Object.assign(runtimeStyle(element),{
-              left:(to.left+to.width/2)+'px',top:(to.top+to.height/2)+'px',
-              fontSize:targetStyle.fontSize,lineHeight:targetStyle.lineHeight,
-              letterSpacing:targetStyle.letterSpacing==='normal'?'0px':targetStyle.letterSpacing,
-              color:targetStyle.color
-            });
+          titleFlights.forEach(flight=>{
+            flight.animation = flight.element.animate([
+              {transform:flight.fromTransform},
+              {transform:flight.toTransform}
+            ],{duration:1600,easing:'cubic-bezier(.25,.35,.55,1)',fill:'both'});
+            runtimeStyle(flight.element).color = flight.toColor;
           });
         } catch { finishIntro(); }
       });
