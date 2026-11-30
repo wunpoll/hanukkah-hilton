@@ -94,6 +94,7 @@ def build_assets():
 
 
 def render_page(lang, copy, event, start, mark):
+    school_url = f'{event["school_url"].rstrip("/")}/{lang}/'
     short, date, weekday = date_labels(start, lang)
     copy = {**copy, "date": date, "weekday": weekday}
     values = {f"copy_{key}": rich(value) if key in RICH_FIELDS else text(value) for key, value in copy.items() if isinstance(value, str)}
@@ -106,7 +107,7 @@ def render_page(lang, copy, event, start, mark):
         "event_time": start.strftime("%H:%M"), "event_year": str(start.year), "date_short": text(short),
         "mark": mark, "mark_version": version(DIST / "assets/logo-fjwc.svg"), "favicon_version": version(DIST / "assets/favicon.svg"),
         "runtime_version": version(DIST / "runtime.css"), "style_version": version(DIST / "style.css"), "script_version": version(DIST / "app.js"), "type_version": version(DIST / "typography.css"), "fonts_version": version(DIST / "assets/fonts.css"), "invitation_version": version(DIST / "invitation.css"),
-        "school_url": text(event["school_url"]), "hotel_url": text(event["hotel_url"]), "congress_url": text(event["congress_url"]), "stmegi_url": text(event["stmegi_url"]),
+        "school_url": text(school_url), "hotel_url": text(event["hotel_url"]), "congress_url": text(event["congress_url"]), "stmegi_url": text(event["stmegi_url"]),
     })
     support_name = {"ru": "СТМЭГИ", "en": "STMEGI", "he": "סטמגי"}[lang]
     values["copy_congressSupport"] = values["copy_congressSupport"].replace(
@@ -171,7 +172,7 @@ def render_page(lang, copy, event, start, mark):
         values[f"{group}_gallery"] = "".join(tiles)
     school_names = {"ru": "«Хая Мушка»", "en": "Beit Chaya Mushka Girls’ School, Kfar Chabad", "he": "״חיה מושקא״"}
     school_name = text(school_names[lang])
-    school_link = f'<a class="school-mention" href="{text(event["school_url"])}">{school_name}</a>'
+    school_link = f'<a class="school-mention" href="{text(school_url)}">{school_name}</a>'
     chapter_ids = PROGRAM_CHAPTERS
 
     programme_items = []
