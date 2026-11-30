@@ -108,6 +108,12 @@ def render_page(lang, copy, event, start, mark):
         "runtime_version": version(DIST / "runtime.css"), "style_version": version(DIST / "style.css"), "script_version": version(DIST / "app.js"), "type_version": version(DIST / "typography.css"), "fonts_version": version(DIST / "assets/fonts.css"), "invitation_version": version(DIST / "invitation.css"),
         "school_url": text(event["school_url"]), "hotel_url": text(event["hotel_url"]), "congress_url": text(event["congress_url"]), "stmegi_url": text(event["stmegi_url"]),
     })
+    support_name = {"ru": "СТМЭГИ", "en": "STMEGI", "he": "סטמגי"}[lang]
+    values["copy_congressSupport"] = values["copy_congressSupport"].replace(
+        support_name,
+        f'<a href="{text(event["stmegi_url"])}" target="_blank" rel="noopener">{support_name}</a>',
+        1,
+    )
     # Start the display (including italic headings), body and date fonts early.
     font_files = ("font-3.ttf", "font-5.ttf", "roboto-mono-variable.ttf") if lang == "he" else ("font-1.ttf", "font-0.ttf", "font-5.ttf", "roboto-mono-variable.ttf")
     values["font_preloads"] = "".join(f'<link rel="preload" href="/assets/{font}" as="font" type="font/ttf" crossorigin>' for font in font_files)
