@@ -640,8 +640,15 @@ window.addEventListener('pagehide', () => clearTimeout(sectionLocationTimer));
 // One 600px spotlight across the page, clipped to live, selectable text.
 // Neutral inline elements avoid changing existing span-based layout rules.
 const glowPointer = window.matchMedia('(hover: hover) and (pointer: fine)');
-// A phone has no hover pointer. Leave its text nodes untouched.
-if (glowPointer.matches && !reduced.matches) {
+// Edge is deliberately excluded. Treat the glow as an optional enhancement:
+// unsupported, touch, reduced-motion and data-saving clients keep plain text.
+const edgeBrowser = /(?:Edg(?:A|iOS)?|Edge)\//.test(navigator.userAgent);
+const glowSupported = typeof CSS !== 'undefined' &&
+  (CSS.supports('background-clip', 'text') || CSS.supports('-webkit-background-clip', 'text')) &&
+  CSS.supports('-webkit-text-fill-color', 'transparent') &&
+  'IntersectionObserver' in window && typeof window.requestAnimationFrame === 'function';
+if (!edgeBrowser && glowSupported && glowPointer.matches && !reduced.matches &&
+    !navigator.connection?.saveData) {
 const glowRadius = 300;
 const glowLabels = [];
 const glowRoots = $$('main, .site-header, .intro-skip, .text-button');
@@ -688,6 +695,10 @@ function glideGlowAxis(position, velocity, target, seconds) {
   return [target + (distance + spring * seconds) * decay,
     (velocity - glowWeight * spring * seconds) * decay];
 }
+function hasTextSelection() {
+  const selection = window.getSelection();
+  return Boolean(selection && selection.rangeCount && !selection.isCollapsed);
+}
 function clearTextGlow() {
   glowTracking = false;
   glowVelocityX = glowVelocityY = 0;
@@ -699,6 +710,10 @@ function clearTextGlow() {
 }
 function paintTextGlow(now) {
   glowFrame = 0;
+  if (hasTextSelection()) {
+    clearTextGlow();
+    return;
+  }
   if (!glowTracking) return;
   const seconds = Math.min((now - glowLastTime) / 1000, 0.064);
   glowLastTime = now;
@@ -751,7 +766,7 @@ if ('IntersectionObserver' in window) {
   glowLabels.forEach(label => visibleGlowLabels.add(label));
 }
 document.addEventListener('pointermove', event => {
-  if (!glowPointer.matches || reduced.matches || event.pointerType === 'touch') {
+  if (!glowPointer.matches || reduced.matches || event.pointerType === 'touch' || hasTextSelection()) {
     clearTextGlow();
     return;
   }
@@ -766,6 +781,11 @@ document.addEventListener('pointermove', event => {
   }
   scheduleTextGlow();
 }, { passive: true });
+// Clear immediately for mouse, keyboard and programmatic selections. Pointer
+// and animation-frame guards also cover Safari's deferred selectionchange event.
+document.addEventListener('selectionchange', () => {
+  if (hasTextSelection()) clearTextGlow();
+});
 window.addEventListener('scroll', scheduleTextGlow, { passive: true });
 window.addEventListener('resize', scheduleTextGlow, { passive: true });
 document.documentElement.addEventListener('pointerleave', clearTextGlow);

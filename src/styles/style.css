@@ -134,6 +134,7 @@ svg {
 ::selection {
   background: var(--gold);
   color: var(--navy);
+  -webkit-text-fill-color: var(--navy);
 }
 
 [hidden] {
